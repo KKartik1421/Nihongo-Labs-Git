@@ -1,0 +1,42 @@
+NIHONGO LAB / PHASE 5D / N2 VOCABULARY
+
+Cumulative study pool: 1727 N2, 2167 N3, 668 N4 and 718 N5 entries (5280 in all),
+using the existing reviewed vocabulary lessons. These are course study lists,
+not an official exhaustive JLPT syllabus.
+
+Easy: two patterns; vocabulary to meaning and meaning to vocabulary.
+Each Easy paper is about 70% N2 words in lesson order, with N3, N4 and N5
+review words (about 10% each) continuing on their own cursors.
+Cursors move only after a pass; every review word returns across rounds.
+
+Wrong choices for N2 words are N2 and N3 words picked to tempt: a shared kanji,
+a similar sound, the opposite, or the same topic. They were drafted by program and
+then read word by word with AI help, removing any that could also be right.
+No person has proofread them. Choices for review words are drafted by rule.
+Medium: six patterns; meanings and hiragana readings in both directions, word
+formation and natural usage. About 60% N2, freshly mixed each time, with N3, N4
+and N5 review from the existing Medium banks. N2 usage and prefix, suffix and
+counter sentences are original writing made with AI help, then answered blind by
+separate AI reviewers and repaired. Wrong readings and missing-kanji choices are
+made by program and checked against JMdict, so none is an accepted answer.
+No person has proofread them.
+
+Hard: nine patterns; the six above placed in sentences, plus sentence blanks,
+closest meaning and opposite meaning. About half N2, with N3, N4 and N5 review
+from the existing Hard banks. N2 sentence questions are original writing made with
+AI help, answered blind by separate AI reviewers and repaired; no person has
+proofread them. Contexts are reviewed lesson sentences. The last 2-3 questions
+preview N1 words. There is no official N1 list: we chose common words outside our
+N5-N2 lessons and checked their readings against JMdict.
+
+Hard sizes: 10-70 questions, 60 seconds each.
+Medium sizes: 10-80 questions, 45 seconds each.
+Easy sizes: 10-130 questions, 30 seconds each; the final short range finishes N2.
+Untimed practice is available.
+
+Strictly above 80% unlocks the next set. At 80% or below, retry the same
+questions and options. Scores are practice accuracy, not official JLPT
+scores. Data and saved progress use a separate N2 vocabulary browser namespace.
+
+Dictionary facts retain existing EDRDG attribution: https://www.edrdg.org/edrdg/licence.html
+Original learning content: © 2026 Nihongo Lab, all rights reserved.

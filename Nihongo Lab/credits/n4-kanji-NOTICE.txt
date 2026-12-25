@@ -1,0 +1,38 @@
+NIHONGO LAB / PHASE 3A / N4 KANJI
+
+Coverage uses all 181 characters in the Nihongo Master study list plus 公 and 無
+as labeled supplements. They are the two JLPT Sensei entries outside the
+181-character list and our existing N5 course. The 22 overlapping N5 characters
+remain in the N5 course. Kanji-Index contains the same 181 in the same order.
+These are study lists. See Q7 of the official JLPT guide for its syllabus policy.
+https://samplequestions.jlpt.jp/e/reference/pdf/guidebook_s_e.pdf#page=10
+
+Study lists and comparison:
+Nihongo Master — https://www.nihongomaster.com/jlpt-n4-kanji-list
+Kanji-Index — https://kanji-index.net/jlpt/n4/
+JLPT Sensei — https://jlptsensei.com/jlpt-n4-kanji-list/
+
+Character readings and stroke counts: KANJIDIC2.
+Example spelling and kana pairs checked against JMdict English, including
+applicability restrictions for alternative spellings and readings.
+The published meanings, notes and example selections are edited by Nihongo Lab.
+KANJIDIC2 and JMdict © James William Breen and EDRDG, CC BY-SA 4.0:
+https://www.edrdg.org/edrdg/licence.html
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Original stroke paths: KanjiVG, © Ulrich Apel and contributors, CC BY-SA 3.0.
+Lesson diagrams use original paths with site colours, labels and animation.
+https://kanjivg.tagaini.net/
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Pinned source releases:
+KANJIDIC2 — https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261208010459/kanjidic2-all-3.6.2+20261208010459.json.tgz
+SHA-256 d659917bf825501ce0c688e4161756e9c58c0b727a78ed2fb8f6fa075d385933
+JMdict English — https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261208010459/jmdict-eng-3.6.2+20261208010459.json.tgz
+SHA-256 e7c338cdec0beea69fc26d6274a41ad9db1a94719ad9b3285df9f2efd41419d0
+KanjiVG — https://codeload.github.com/KanjiVG/kanjivg/zip/refs/tags/r20260714
+SHA-256 220782dda2204b0f595c5051e80c5b8505e77bd91e5bfab27cb62a431729a8fc
+
+JapanDict and Jisho links on each lesson provide further dictionary lookup.
+Per-pair verification uses the pinned JMdict data. The Jisho query could not
+be accessed during the source check and did not form part of that verification.

@@ -1,0 +1,37 @@
+NIHONGO LAB — N5 GRAMMAR QUIZ
+Reviewed: 13 December 2026
+
+SCOPE AND AUTHORSHIP
+The existing 84 Nihongo Lab grammar lessons and their 169 applications define the permitted grammar scope. All quiz sentences, choices and passages are original Nihongo Lab material or our existing original lesson examples. No publisher question bank or passage has been reproduced. The user selected the 17 listed Hard patterns; there is no H08. No above-N5 portion is included.
+
+PRIMARY SOURCE
+Our complete grammar collection: ../n5-grammar.html
+Source data: n5-grammar-data.json
+
+EXTERNAL REFERENCES AND ACCESS
+Official JLPT test sections: https://www.jlpt.jp/e/guideline/testsections.html
+Official sample questions: https://www.jlpt.jp/e/samples/forlearners.html
+Official practice workbooks: https://www.jlpt.jp/e/samples/sampleindex.html
+Those three links redirected to maintenance when checked on 13 December 2026; their contents were not consulted. The ★ fragment-selection and four-option passage conventions follow the user's specified formats.
+Japan Foundation Irodori resources: https://www.irodori.jpf.go.jp/en/resources.html
+Grammar Notes: https://www.irodori.jpf.go.jp/assets/data/Grammar_all.pdf
+Bunpro library: https://bunpro.jp/grammar_points
+Tae Kim verb sequences: https://guidetojapanese.org/learn/complete/verb_sequences
+The requested Tae Kim series URL was inaccessible; the accessible chapter above was used instead.
+Tanki Master publisher information: https://publishing.bonjinsha.co.jp/books/7612 — metadata only; book exercises were not accessed.
+Question-specific links appear in the review; our grammar lessons retain further source credits. External references support natural usage and accuracy and do not expand the primary syllabus.
+
+PRACTICE AND STORAGE
+Easy follows 169 usages serially. Medium and Hard schedule less-practised questions and patterns and protect the previous ten passed papers from exact paper, pattern-order and complete target-set repetition. Short sessions rotate formats across attempts. Passage blanks form adjacent pairs. Multiple-correct tasks use one selectable combination. Four choices and one mark per question. Strictly more than 80% unlocks the next set; failed or unfinished papers retain their selection and choices. Timing and limits match the existing quiz settings.
+Coverage is browser-local and separated by difficulty. It counts completed attempts once, records repeated mistakes and distinguishes distinct questions from retries. Two distinct questions are a coverage signal, not a validated mastery threshold. No practice score certifies readiness for another JLPT level.
+PDF documentation remains deferred until Phase 2C finishes.
+
+LICENCE
+Original Nihongo Lab content: © 2026 Nihongo Lab, all rights reserved.
+External publishers retain their own rights.
+
+N4 STRETCH (added 2026-12-21)
+Hard papers end with 2 clearly marked N4 stretch questions (3 from 20 questions), added on top
+of the chosen size. They are approved N4-level questions from our N4 grammar quiz bank (meaning,
+particle, formation and form selection) and link to the N4 grammar lessons. N5 coverage counts
+N5 questions only, and the study advice treats a stretch miss as a look ahead, not a gap.

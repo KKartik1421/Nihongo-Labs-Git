@@ -1,0 +1,12 @@
+NIHONGO LAB / PHASE 4D / N3 QUIZ ROOM
+
+Kanji and Vocabulary practice are open: Easy, Medium and Hard.
+Grammar practice is open: Easy, Medium and Hard (Hard ends with 2-3 N2 stretch questions).
+Model papers remain deferred
+until after N3; reading and listening question types are reserved for them.
+
+The approved N4 room supplies the layout, category cards, local fonts,
+glossy surfaces, floating hover effect and responsive styling.
+The N3 room uses the existing afternoon scene.
+
+N3 practice is cumulative across N3, N4 and N5. Proportions are flexible.

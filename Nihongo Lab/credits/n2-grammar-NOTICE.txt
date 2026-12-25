@@ -1,0 +1,30 @@
+NIHONGO LAB / PHASE 5C / N2 GRAMMAR
+
+216 grammar lessons. The JLPT publishes no grammar list; this is a practical study collection.
+
+Base list: JLPT Sensei, 197 points. https://jlptsensei.com/jlpt-n2-grammar-list/
+Left out, already taught: にしても～にしても (N3 0082)、より (from) (N4 0123)
+Added (21): たところ、を～として / を～とする、折に、くらいなら、ことになると / こととなると、ずじまい、てこのかた、てみせる、となると / となれば、とは、ぶる、ないとも限らない、はさておき、ようものなら、ようになっている、ばと思います、ったら / ってば、のなんのって、といったら、み、連用中止
+A point was added when at least two N2 lists, or the old official level-2 list, have it and no N5-N3 lesson teaches it.
+
+LISTS COMPARED (read 2026-12-22):
+JLPT Sensei, 197 grammar points. https://jlptsensei.com/jlpt-n2-grammar-list/
+Bunpro Grammar Library, 221 course entries. https://bunpro.jp/grammar_points
+日本語NET. https://nihongokyoshi-net.com/jlpt-grammars/
+jn1et, 116 index rows. https://jn1et.com/jlpt/
+Hedgehog Japanese, 148 lessons. https://hedgehog-japanese.com/category/grammar/jlpt-n2/
+Old official level-2 list (2002 specification), copied, 170 items. https://www7a.biglobe.ne.jp/nifongo/data/l2_kino.html
+The 2002 specification was read in a copy on a teacher's website, not in the original book.
+Official test-specifications policy: https://samplequestions.jlpt.jp/e/reference/pdf/guidebook_s_e.pdf#page=10
+
+Source access: the lesson pages of JLPT Sensei showed a bot check and were not read; its links are catalog entries.
+Matching lesson pages of 日本語NET and Bunpro, and a few of Hedgehog and jn1et, were read for meaning, connection and tone.
+Fifteen points had no matching lesson page and rest on the lists and editorial knowledge.
+Names, levels, meanings and connections are facts taken from these sources. No example sentence was copied.
+
+Example policy: one usage, six examples; two usages, four each; three or more usages, two each; each comparison, two.
+Explanations, examples, translations, notes and comparisons were written for Nihongo Lab.
+Original learning content: © 2026 Nihongo Lab, all rights reserved.
+
+Kana was drafted with SudachiPy 0.7.0 / SudachiDict-small 20261015 and then reviewed.
+https://github.com/WorksApplications/SudachiPy

@@ -1,0 +1,61 @@
+NIHONGO LAB - N5 VOCABULARY - PHASE 2B / COMPLETE STUDY COLLECTION
+Reviewed 11 December 2026
+
+Study reference: Open Anki JLPT decks by Jamie Sinclair and contributors.
+https://github.com/jamsinclair/open-anki-jlpt-decks
+Pinned revision: 1ad66734417aca9dbcca6b2d5ee440cb13ab3ba0
+The n5.csv file contains 718 data rows. All 718 rows are adapted here, across eight table pages.
+Repository code/data notice: MIT, Copyright (c) 2020 Jamie Sinclair.
+See VOCAB-CORPUS-LICENSE.txt for the full MIT notice.
+The repository credits chyyran's deck and Jonathan Waller's Tanos lists.
+Tanos original study-list permission: Creative Commons Attribution (BY),
+version unspecified on the source permission page:
+https://www.tanos.co.uk/jlpt/sharing/
+Original study lists: https://www.tanos.co.uk/jlpt/
+
+Readings, selected senses, word classes and kanji meanings were checked
+using JapanDict (https://www.japandict.com/), with JMdict and KANJIDIC2.
+Copyright James William Breen and the Electronic Dictionary Research
+and Development Group (EDRDG).
+Source licence: https://www.edrdg.org/edrdg/licence.html
+Dictionary-derived and edited learning data are shared under CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/
+The 2,154 example sentences, kana readings and English translations were
+written for this collection; dictionary example sentences were not copied.
+These original examples: © 2026 Nihongo Lab, all rights reserved.
+The downloadable n5-vocabulary-data.json retains provenance and edits.
+
+Editorial choices: first spelling variants are displayed; 朝御飯 is shown as
+the familiar 朝ご飯. Source spellings and glosses remain in source fields.
+Readings use hiragana, including loanwords, with pronunciation marks
+preserved. In 在る/有る the source's two separate senses are retained and
+their usual kana spelling ある is explained. Parts of speech describe the
+selected learning sense. Exactly three original examples per word are supplied here.
+Component meanings are short recognition aids, not a literal translation
+formula for compounds. 々 is an iteration mark, not a separate kanji.
+
+Kanji study-level labels are community estimates, not an official JLPT
+syllabus. Existing Nihongo Lab N5 lessons take priority. Other labels use
+JapanDict's kanji pages; 椅 is supplemented by Kanshudo:
+https://www.kanshudo.com/kanji/%E6%A4%85
+飴 has no assigned level in this registry. Unavailable character lessons
+have no active link. Their planned routes are saved in kanji-link-state.json;
+the next build activates a link when its real lesson file exists, including
+at a different level from the current estimate.
+
+There is no official exhaustive modern JLPT vocabulary list. Counts vary
+with source selection, senses, variants and counting method. This site's
+718-row working reference is not an official exam syllabus. All 718 entries and their detail pages are released. Each table page has
+at most 100 rows; the final page has 18.
+
+Completion editorial record: familiar spellings include ご飯, 晩ご飯, 昼ご飯,
+終わる, 再来年 and 曲がる. 伯父さん is used for おじさん; the source 伯父
+by itself does not carry the full さん reading. ラジオカセ is corrected to
+ラジカセ. ゆっくり is displayed as the base adverb with optional と explained.
+Parenthetical source annotations such as (する) and (〜を) are removed from
+readings while the original source fields remain. コピーする is checked from
+the dictionary base コピー plus productive する and its suru-verb tag.
+Source entries with duplicate spellings but different readings/senses stay
+separate (e.g., 九きゅう/く, 一日いちにち/ついたち, 私わたし/わたくし).
+Research and authoring checkpoints allow interrupted work to resume; PDF
+documentation is updated once after the phase is complete.

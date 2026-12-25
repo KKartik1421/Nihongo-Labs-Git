@@ -1,0 +1,42 @@
+NIHONGO LAB / PHASE 4A / N3 KANJI
+
+345 new lessons: 341 Nihongo Master entries plus 的, 身, 阪 and 誰 from JLPT Sensei.
+The other 26 JLPT Sensei N3 entries already have lessons: 25 in N4 and one in N5.
+The 341 main characters also match the new N3 characters in the pinned community
+367-character classification after excluding our earlier N4 lessons.
+Our 103 N5 + 183 N4 + 345 N3 lessons cover 631 unique characters.
+These are transparent study-source choices, not an official exhaustive syllabus.
+
+Study references:
+Nihongo Master - https://www.nihongomaster.com/jlpt-n3-kanji-list - 341
+JLPT Sensei - https://jlptsensei.com/jlpt-n3-kanji-list/ - 370
+Pinned community JLPT labels - https://github.com/davidluzgouveia/kanji-data - 367
+Kanji-Index - https://kanji-index.net/jlpt/n3/ - 370
+
+The official FAQ redirected to maintenance during this task. No inaccessible
+official page was claimed as a current source. The accessible study references
+explain the absence of an official current kanji list.
+
+Character readings and stroke counts: pinned KANJIDIC2.
+All example spellings, kana readings and applicable senses checked with JMdict.
+Original character notes, word notes, selections and edited meanings: Nihongo Lab.
+KANJIDIC2 and JMdict: copyright James William Breen and EDRDG, CC BY-SA 4.0.
+https://www.edrdg.org/edrdg/licence.html
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Stroke artwork: KanjiVG, copyright Ulrich Apel and contributors, CC BY-SA 3.0.
+Original geometry retained with site colours, numbering and playback.
+https://kanjivg.tagaini.net/
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Pinned dictionaries: 3.6.2+20261208010459. KanjiVG: r20260714.
+kanjidic2-all.json.tgz - https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261208010459/kanjidic2-all-3.6.2+20261208010459.json.tgz
+SHA-256 d659917bf825501ce0c688e4161756e9c58c0b727a78ed2fb8f6fa075d385933
+jmdict-eng.json.tgz - https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261208010459/jmdict-eng-3.6.2+20261208010459.json.tgz
+SHA-256 e7c338cdec0beea69fc26d6274a41ad9db1a94719ad9b3285df9f2efd41419d0
+kanjivg.zip - https://codeload.github.com/KanjiVG/kanjivg/zip/refs/tags/r20260714
+SHA-256 220782dda2204b0f595c5051e80c5b8505e77bd91e5bfab27cb62a431729a8fc
+
+Jisho and JapanDict links are provided for further learner lookup.
+Dictionary verification used the pinned data, not a claim to have fetched
+every external dictionary page.

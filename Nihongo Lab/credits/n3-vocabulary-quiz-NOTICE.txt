@@ -1,0 +1,40 @@
+NIHONGO LAB / PHASE 4D / N3 VOCABULARY
+
+Cumulative study pool: 2167 N3, 668 N4 and 718 N5 entries (3553 in all),
+using the existing reviewed vocabulary lessons. These are course study lists,
+not an official exhaustive JLPT syllabus.
+
+Easy: two patterns; vocabulary to meaning and meaning to vocabulary.
+Each Easy paper is about 70% N3 words in lesson order, with N4 and N5
+review words (about 15% each) continuing on their own cursors.
+Cursors move only after a pass; every N4 and N5 word returns across rounds.
+Incorrect choices share the target word’s part of speech wherever possible,
+and never share its spelling, reading or a key word of its meaning.
+
+Medium: six patterns; vocabulary to meaning, meaning to vocabulary, vocabulary
+to hiragana, hiragana to vocabulary, word formation and natural usage.
+Every Medium set is freshly mixed: about 55-65% N3 with N4 and N5 review, all
+six patterns in every set, 10-70 questions at 45 seconds each. Reading choices
+never include an accepted reading of the target (JMdict spellings).
+N3 usage and prefix/suffix items are original writing; N3 compound-part items
+use kanji that sound or look alike and never complete a dictionary word.
+N4 and N5 review items come from the approved N4 Medium bank.
+
+Hard: nine patterns; the six Medium patterns, with meanings and readings asked
+inside sentences, plus complete the sentence, closest meaning and opposite meaning.
+About 45-55% N3 with N4 and N5 review, 10-60 questions at 60 seconds each; the
+final 2 questions (3 from 20 questions) preview N2 words.
+N3 cloze, synonym and antonym items and N2 preview sentences are original writing;
+N3 contexts are the reviewed lesson examples; N4 and N5 review comes from the
+approved N4 Hard bank. N2 preview words were chosen from a community JLPT N2
+list (tanos.co.uk), checked against JMdict; it is not an official syllabus.
+Easy sizes: 10-110 questions, 30 seconds each; the final short range finishes N3.
+Untimed practice is available.
+
+Strictly above 80% unlocks the next set. At 80% or below, retry the same
+questions and options. Scores are practice accuracy, not official JLPT
+scores. Data and saved progress use a separate N3 vocabulary browser namespace.
+
+Corpus provenance: https://github.com/jamsinclair/open-anki-jlpt-decks
+Dictionary facts retain existing EDRDG attribution: https://www.edrdg.org/edrdg/licence.html
+Original learning content: © 2026 Nihongo Lab, all rights reserved.

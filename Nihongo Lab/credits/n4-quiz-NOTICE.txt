@@ -1,0 +1,14 @@
+NIHONGO LAB / PHASE 3D / TASK 1 / N4 QUIZ ROOM
+
+Kanji, Vocabulary and Grammar practice are available in all three difficulties.
+Model papers remain deferred until after N3.
+
+The approved N5 room supplies the layout, category cards, local fonts,
+glossy surfaces, floating hover effect and responsive styling.
+The N4 room uses the existing early-morning scene.
+
+Future N4 practice will be cumulative across N4 and N5. Proportions are
+flexible rather than fixed quotas, as clarified by the user.
+Existing N5 questions, scoring and progression are retained.
+
+The quiz-room landing itself does not load a question or scoring engine.

@@ -1,0 +1,37 @@
+NIHONGO LAB / PHASE 3B / N4 VOCABULARY
+
+This collection covers all 668 entries in the pinned Open Anki JLPT N4 CSV.
+The same corpus family supplies the existing N5 vocabulary course.
+Source selection, original expressions, source rows and source GUIDs are retained
+in the editable project corpus. Common spelling and reading corrections are recorded.
+
+Source revision: 1ad66734417aca9dbcca6b2d5ee440cb13ab3ba0
+https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/1ad66734417aca9dbcca6b2d5ee440cb13ab3ba0/src/n4.csv
+SHA-256 0e835f40a8d2a1f191d7aa499076002756fa099b95634758376f43c73793e9f6
+Open Anki JLPT, MIT licence: VOCAB-CORPUS-LICENSE.txt
+Original lists: Jonathan Waller / Tanos, https://www.tanos.co.uk/jlpt/
+Sharing permission: https://www.tanos.co.uk/jlpt/sharing/
+
+Vocabulary counts reported by the research references:
+Nihongo Master — 684 — Published N4 study-list count
+https://www.nihongomaster.com/jlpt-n4-vocabulary-list
+JLPT Sensei — about 1,500 — Overall N4 vocabulary estimate, including earlier learning
+https://jlptsensei.com/jlpt-n4-vocabulary-list/
+Open Anki JLPT / Tanos-derived corpus — 668 — N4 CSV rows excluding header, same corpus family as our N5 course
+https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/1ad66734417aca9dbcca6b2d5ee440cb13ab3ba0/src/n4.csv
+Official test-specifications policy: https://samplequestions.jlpt.jp/e/reference/pdf/guidebook_s_e.pdf#page=10
+
+Lexical checks: JMdict English, pinned release 3.6.2+20261208010459
+© James William Breen and Electronic Dictionary Research and Development Group.
+https://www.edrdg.org/edrdg/licence.html
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Edited learning meanings, part-of-speech labels, as far as derived from the dictionaries, are under CC BY-SA 4.0. Original usage notes and example sentences: © 2026 Nihongo Lab, all rights reserved.
+Dictionary readings were verified against JMdict with spelling/reading restrictions.
+Productive する verbs and grammar expressions are identified in the lexical audit.
+New kanji component meanings use pinned KANJIDIC2 data. Existing component
+meanings retain their prior dictionary checks. Pending community level labels
+use David Gouveia's kanji-data, based on Jonathan Waller's Tanos resources.
+https://github.com/davidluzgouveia/kanji-data
+Available project lesson routes determine which component links are active.
+Jisho and JapanDict links provide further lookup for each vocabulary entry.

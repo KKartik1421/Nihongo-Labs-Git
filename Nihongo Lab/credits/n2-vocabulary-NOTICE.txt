@@ -1,0 +1,42 @@
+NIHONGO LAB / PHASE 5B / N2 VOCABULARY
+
+1,727 vocabulary lessons, each with five or more original example sentences.
+The JLPT publishes no vocabulary list. This is a practical study collection, not an official syllabus.
+
+BASE SELECTION: 1,906 rows from Open Anki JLPT, MIT license.
+https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/1ad66734417aca9dbcca6b2d5ee440cb13ab3ba0/src/n2.csv
+Revision: 1ad66734417aca9dbcca6b2d5ee440cb13ab3ba0
+SHA-256: 2d0f1ddd6222881cd9fc2ca701db74300af99b3f1f84d5ac3c18411c20f0c055
+Original Tanos / Jonathan Waller ancestry: https://www.tanos.co.uk/jlpt/
+Source permission: https://www.tanos.co.uk/jlpt/sharing/
+MIT notice: VOCAB-CORPUS-LICENSE.txt
+
+Left out: 144 rows our N5-N3 lessons already teach and 5 source mistakes.
+Joined: 45 second spellings, shown in the main word's note.
+Added: 15 checked words the base list does not have.
+
+COVERAGE COMPARISONS (read 2026-12-22):
+Nihongo Master: 1,910 advertised entries. https://www.nihongomaster.com/jlpt-n2-vocabulary-list
+Shikken: 1,739 entries, CC BY-SA 4.0. https://shikken.app/en/jlpt-n2-vocabulary-list/
+A Tanos N2 PDF was a further coverage reference; it is not republished.
+Open Anki, Shikken and that PDF share Tanos ancestry, so their agreement is not independent proof.
+日本語教育語彙表 (http://jhlee.sakura.ne.jp/JEV/) was used to compare general difficulty.
+It grades difficulty, not JLPT level. Its contents are not republished here.
+JLPT Sensei was not used for vocabulary selection or counts.
+
+LEXICAL DATA:
+JMdict English 3.6.2+20261208010459; spelling and reading restrictions checked.
+15 set phrases and word parts have no matching headword there and were checked by hand.
+© James William Breen and the Electronic Dictionary Research and Development Group.
+https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project
+https://www.edrdg.org/edrdg/licence.html
+KANJIDIC2 supplies component meanings; only completed lessons open from the character cards.
+Pending level labels use the community kanji-data assignment, not an official syllabus.
+https://github.com/davidluzgouveia/kanji-data
+
+Dictionary-derived data: CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+Original usage notes and examples: © 2026 Nihongo Lab, all rights reserved.
+Kana was drafted with SudachiPy 0.7.0 / SudachiDict-small 20261015 and then reviewed.
+https://github.com/WorksApplications/SudachiPy
+Jisho and JapanDict are further-lookup links; links do not claim page-by-page consultation.

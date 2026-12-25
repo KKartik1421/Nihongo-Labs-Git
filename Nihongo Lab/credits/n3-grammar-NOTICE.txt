@@ -1,0 +1,34 @@
+NIHONGO LAB / PHASE 4C / N3 GRAMMAR
+
+The collection covers all 182 public JLPT Sensei catalog points, numbered
+1–182 across five source pages, the same publisher used for N5 and N4 grammar.
+Combined labels remain single lessons; their distinct uses are explained inside.
+
+Working reference: https://jlptsensei.com/jlpt-n3-grammar-list/
+Count comparison: https://bunpro.jp/grammar_points (220 N3 course entries)
+Official test-specifications policy: https://samplequestions.jlpt.jp/e/reference/pdf/guidebook_s_e.pdf#page=10
+
+MISSING-POINT REVIEW (2026-12-18):
+Bunpro-only entries placed at N2 by the primary publisher: に基づいて、からこそ、ばかりに、ばかりだ、と同時に、次第、どころか、せっかく、一方で、に限る、ところだった、あるいは
+Already taught in the N4 collection: おきに、ことになる、ことにする、まま、間に、そうだ、ことがある
+Taught inside an N3 lesson: ないうちに (うちに)
+Not added for now: である、のはXの方だ、させてもらう、と言える、かというと、言うまでもない、と並んで、に合わせて、点、同士、ますます、必ずしも
+
+Lesson explanations, formation hints, example sentences, translations, notes,
+concept guides and contextual comparisons were written for Nihongo Lab.
+Original learning content: © 2026 Nihongo Lab, all rights reserved.
+
+Example policy: lessons with one usage have six examples; lessons with two usages
+have four per usage; lessons with three or more usages have two per usage; each
+comparison has two contextual examples. Every example has a kana reading and English.
+
+Source access: 98 JLPT Sensei lesson pages were read with standard requests. The site's
+bot check blocked the other 84; those were not consulted. Where a matching Bunpro page
+was readable (75 points), it was consulted for formation and usage and is linked in
+the lesson. Nine points relied on the catalog entry and editorial knowledge only.
+Public pattern identifiers and links establish coverage. Publishers retain rights
+to their lesson wording and examples. See the research logs for access status.
+
+Kana draft readings use SudachiPy 0.7.0 / SudachiDict-small 20261015 during authoring,
+then a contextual review. These are build/QA tools, not browser dependencies.
+https://github.com/WorksApplications/SudachiPy

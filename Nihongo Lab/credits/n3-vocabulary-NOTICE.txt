@@ -1,0 +1,41 @@
+NIHONGO LAB / PHASE 4B / N3 VOCABULARY
+
+2167 vocabulary lessons, with five to eight original contextual examples each.
+This is a practical study collection, not an official exhaustive JLPT syllabus.
+Earlier-level overlaps are retained where useful; continue studying N5 and N4.
+
+BASE SELECTION: 2,140 entries from Open Anki JLPT, MIT license.
+https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/1ad66734417aca9dbcca6b2d5ee440cb13ab3ba0/src/n3.csv
+Revision: 1ad66734417aca9dbcca6b2d5ee440cb13ab3ba0
+SHA-256: ba071571d344e60b0e1fd11cd2e98a6aaa04515361653ca45147129460531297
+Original Tanos / Jonathan Waller ancestry: https://www.tanos.co.uk/jlpt/
+Source permission: https://www.tanos.co.uk/jlpt/sharing/
+MIT notice: VOCAB-CORPUS-LICENSE.txt
+
+COVERAGE COMPARISONS (accessed 2026-12-17):
+Nihongo Master: 1,621 advertised entries; full 51-page public PDF inventory compared.
+https://www.nihongomaster.com/jlpt-n3-vocabulary-list
+Shikken: 1,652 entries, CC BY-SA 4.0; public CSV inventory compared.
+https://shikken.app/en/jlpt-n3-vocabulary-list/
+Supplied 93-page Tanos PDF used only as a supplementary factual coverage reference.
+The source PDF itself is not republished. Open Anki and Tanos share source ancestry.
+Shikken also credits Tanos. Agreement does not independently prove JLPT membership.
+Spelling variants were resolved against JMdict before selecting useful additions.
+JLPT Sensei was not used for vocabulary selection, coverage or count.
+
+LEXICAL DATA:
+JMdict English 3.6.2+20261208010459; spelling/reading restrictions checked.
+© James William Breen and the Electronic Dictionary Research and Development Group.
+https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project
+https://www.edrdg.org/edrdg/licence.html
+KANJIDIC2 supplies component meanings; actual completed lesson routes control links.
+Pending level labels use the community kanji-data assignment, not an official syllabus.
+https://github.com/davidluzgouveia/kanji-data
+
+Dictionary-derived data: CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+Original usage notes and examples: © 2026 Nihongo Lab, all rights reserved.
+Kana draft readings use SudachiPy 0.7.0 / SudachiDict-small 20261015 during authoring.
+These are build/QA tools, not browser dependencies. Reading corrections are recorded.
+https://github.com/WorksApplications/SudachiPy
+Jisho and JapanDict are further-lookup links; links do not claim page-by-page consultation.

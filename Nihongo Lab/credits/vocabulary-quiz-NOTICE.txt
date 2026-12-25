@@ -1,0 +1,80 @@
+NIHONGO LAB / N5 VOCABULARY QUIZZES / 13 DECEMBER 2026
+
+Easy follows the approved 718-entry vocabulary list in its existing order.
+It asks vocabulary-to-meaning and meaning-to-vocabulary questions, up to
+50 questions, with 30 seconds per question by default.
+
+Medium draws from that list and the 822 example-word records already used
+in the 103 Kanji lessons. Repeated spellings/readings are merged, producing
+1266 distinct word/reading records. Four formats are used: vocabulary to
+meaning, meaning to vocabulary, vocabulary to pronunciation, and
+pronunciation to vocabulary. Medium offers 5, 10, 15, 20, 25 or 30 questions,
+with 40 seconds per question by default. Untimed practice remains available.
+
+Medium targets, pattern order, distractors and option positions are seeded
+and randomized. Every paper includes all four formats and both reference
+sources. Pronunciation questions use kanji-bearing words, hide the tested
+reading, and omit answer-reading hints. Homophones, duplicate spellings,
+known alternative readings and overlapping meaning choices are excluded
+from wrong options. All readings and meanings come from the existing data.
+
+Each correct answer scores 1. Wrong and unanswered questions score 0.
+Strictly above 80% unlocks the next set: 25/30 passes, while 24/30 does not.
+At 80% or below, or before finishing, the same seeded paper remains pending.
+Retry resets answers and the timer; it does not reroll the paper.
+
+Cycles mean personal practice rounds. The previous ten passed randomized
+sets are remembered separately per course and difficulty. A new set changes
+its paper, format sequence and complete target/word selection relative to
+that history. Individual words may recur for review. Practice continues
+beyond ten rounds; there is no fixed global visitor rotation. Reloading a
+passed review or retrying the same passed paper does not add another round.
+
+Easy and Medium vocabulary progress are separate, and Kanji progress is
+stored separately. Histories and answers stay on the current browser;
+clearing its storage removes them. No account or server score store is added.
+
+Review shows all choices, scoring, the word/reading/meaning and existing
+usage notes. Vocabulary-list words link to their own lessons; supplemental
+examples link to their original Kanji lessons. Dictionary links are retained.
+
+References and licences:
+assets/n5-vocabulary-data.json
+assets/n5-vocabulary-quiz-examples.json
+assets/vocabulary-NOTICE.txt
+assets/kanji-quiz-NOTICE.txt
+Edited learning data: CC BY-SA 4.0; existing Open Anki JLPT / Tanos corpus,
+JMdict/KANJIDIC2 and EDRDG credits remain intact. No new library, framework,
+font, image or external service is introduced. The development PDF will be
+updated once at the end of Phase 2C, as requested.
+
+HARD VOCABULARY / TASK 5
+
+Hard retains the four meaning/reading formats and adds sentence blanks,
+closest-meaning paraphrases and contextual opposites: seven formats.
+The bank contains 36 original cloze questions, 20 paraphrases and 20
+opposites. Definitions and readings use the existing N5 collection and
+linked dictionaries. Sentences and explanations are original.
+
+Hard sessions contain 10, 20 or 25 questions. Their splits are 9 N5 +1 N4,
+18 N5 +2 N4, and 22 N5 +3 N4 respectively. Exactly 10% is impossible in
+a 25-question paper; three N4 questions were explicitly requested.
+N4 questions are marked before answering and in the review. Their eight
+possible targets are 予約, 約束, 説明, 必要, 理由, 注意, 用意 and 予定.
+N4 is a study-list classification. Dictionary and level-source links are
+preserved per word in assets/n5-vocabulary-hard-data.json. N5 question
+targets and their distractor pool use the existing N5 list.
+
+Default Hard time is 60 seconds per question, or 25 minutes at the maximum.
+Untimed practice remains available. Strictly above 80% advances: 21/25
+passes and 20/25 stays pending. Failed or unfinished papers keep their seed.
+The previous ten passed sets protect new Hard papers; practice continues
+beyond ten rounds. Full sentence readings, translations and explanations
+appear in the answer review, without revealing a blank answer early.
+
+Hard data: assets/n5-vocabulary-hard-data.json
+Dictionary sources are linked for each original context and N4 term.
+No publisher exercise collection is copied. Existing source credits and
+the project CC BY-SA 4.0 policy remain. No new library, framework, font,
+image, audio service or account system is introduced. The development
+PDF remains deferred until the end of Phase 2C.

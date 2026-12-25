@@ -1,0 +1,42 @@
+NIHONGO LAB / PHASE 3D TASK 6 / CUMULATIVE N4 GRAMMAR QUIZ
+
+Course scope: 132 N4 lessons (294 usages) and 84 N5 lessons (169 usages).
+The community study collection is not an official exhaustive JLPT syllabus.
+Main content uses our existing grammar meanings, connections, usage explanations
+and examples. New questions, contexts, distractors and passages are original.
+N5 practice is reused within this cumulative room; the N5 room is unchanged.
+Easy/Medium/Hard have 4/10/17 patterns. H08 was not requested.
+Question counts: {"easy":1295,"medium":1255,"hard":1418}.
+All four options are selectable combinations where multiple statements are correct.
+Sentence rearrangement selects the fragment at the star, with stable accepted answers.
+Linked passages keep both blanks together. Answers appear after finishing only.
+
+Easy: serial cumulative coverage, up to 100; 35 seconds per question.
+Medium: fresh cumulative mix, up to 60; 60 seconds per question.
+Hard: up to 50; 90 seconds per question; final 2 N3 questions at size 10,
+final 3 at sizes 20-50. The main block mixes N4 and N5 flexibly.
+The 19 N3 stretch points are actually assessed, with original contexts, and
+link to accessible Bunpro references. N3 lesson routes remain inactive.
+Untimed practice, same-paper retry, saved answers, concise review and coverage.
+Advance strictly above 80%; 80% does not pass. Thirty passed sets are remembered
+per randomized difficulty. Generation continues beyond that history.
+Progress is specific to this browser; no visitor scores are sent to a server.
+Practice accuracy and coverage are not an official JLPT score or certification.
+
+References actually accessed for grammar facts and question-format research:
+https://bunpro.jp/grammar_points
+https://www.irodori.jpf.go.jp/en/resources.html
+https://www.irodori.jpf.go.jp/assets/data/Grammar_all.pdf
+Individual course and N3 Bunpro references are provided after submission.
+Official JLPT test sections and sample URLs were checked but redirected to
+maintenance pages during research; their question contents were not consulted.
+Tae Kim cause/passive page was inaccessible and was not used.
+No Tanki Master question bank was accessed or reproduced.
+No third-party questions or passages were copied. Facts informed original tasks.
+
+Implementation: existing HTML, CSS, ES modules, JavaScript and local fonts.
+Python standard-library compilers and Node.js standard-library build/check tools.
+No new library, framework, font, asset, sky animation or CSS dependency.
+Shared N5 glossy cards, difficulty animations and early-morning N4 scene retained.
+Local content and distribution assets are generated from editable PSV/JSON sources.
+Model papers remain deferred. The project PDF is unchanged at the user request.

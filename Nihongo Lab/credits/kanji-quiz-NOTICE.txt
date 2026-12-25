@@ -1,0 +1,71 @@
+NIHONGO LAB — N5 KANJI QUIZ — PHASE 2C / RESEARCH 12 DECEMBER 2026 / COMPLETED 13 DECEMBER 2026
+
+Scope: quiz landing page and complete Kanji quiz. Vocabulary, Grammar and
+Model Test Papers appear as forthcoming categories; no quizzes for those
+subjects are generated in this phase.
+
+Study basis: the existing103-character N5 working collection. No exhaustive
+official JLPT kanji syllabus exists. Existing readings and meanings were
+checked with JapanDict using KANJIDIC2/JMdict, James William Breen/EDRDG.
+https://www.nihongomaster.com/jlpt-n5-kanji-list
+https://www.japandict.com/
+https://www.edrdg.org/edrdg/licence.html
+
+New word-reading and sentence banks use words already present in the
+approved kanji lessons. Companion segmentation and uncertain readings were
+checked against public dictionary entries. References are stored per item
+in assets/n5-kanji-quiz-data.json and linked in each answer review.
+Sentences, notes, question wording and advice were authored for this site.
+No publisher example collection or paid lesson text was copied.
+
+Original learning data: © 2026 Nihongo Lab, all rights reserved. Linked
+publishers retain their rights. Existing fonts, Three.js and artwork retain
+their separate licences. No new framework, font, image or library is added.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Easy uses sequential kanji in the chosen range, up to50 questions. Medium
+uses a fresh selection of up to30; Hard up to25. Question formats and option
+positions vary with each new Medium/Hard set. Fresh shuffling replaces the
+proposed fixed order cycle, as requested by the user.
+
+Default time:30seconds per Easy question,40 Medium,60 Hard. The timer can be
+turned off for relaxed practice. Timed sessions use a saved absolute
+deadline, so reloading or changing tabs does not reset the allowance.
+
+Each correct answer earns1 mark; incorrect/unanswered answers earn0.
+Reviews distinguish incorrect from unanswered, show every answer and link
+the relevant N5 lesson. Scores are practice accuracy, not official JLPT
+scaled scores. Advice is generated from transparent score/skill rules;
+it does not predict an exact number of study hours or exam readiness.
+
+Dictionary reading questions exclude alternative valid readings from wrong
+choices. Several rare kun-readings are not selected as beginner questions. A middle
+dot marks okurigana; a hyphen marks a prefix/suffix, matching the lessons.
+Word reading choices change only the N5 segment. Companion kanji outside
+N5 show their reading; an exact future level is not invented when unknown.
+Hard sentences provide kana context with the tested word masked.
+
+Score strictly above 80% to unlock the next set (9/10 passes; 8/10 does
+not). Easy advances to the next serial range. Medium/Hard generate fresh
+content, word selection, question-format order and answer positions. At
+80% or below, retry the identical paper with a reset timer. Failed sets
+remain pending separately for each difficulty, including after reload.
+
+One current session, unlocked Easy ranges and pending retry sets are saved
+on this browser.
+There is no account, shared visitor cycle, server score store or leaderboard.
+Print / save PDF uses the browser's print facility and includes the entire
+review sheet. The development PDF is a separate phase-completion record.
+
+Randomized Medium and Hard practice now retain the previous ten passed
+sets in browser-local history. Each new set changes its full paper, format
+sequence and complete target/word selection against that window. Individual
+kanji or words may return for review. Practice continues beyond ten rounds;
+this is not a fixed shared visitor cycle. Reloading the review does not
+count another round, and scores at or below 80% retain the same paper.
+
+N4 STRETCH (added 2026-12-21)
+Hard papers end with 2 clearly marked N4 stretch questions (3 from 20 questions), added on top
+of the chosen size. They are drawn from our approved N4 kanji quiz data (meaning, meaning to kanji
+and complete-word reading) and link to the N4 kanji lessons. A stretch miss is a look ahead, not
+a gap: the study advice says so. Scores remain practice accuracy, not official JLPT scores.

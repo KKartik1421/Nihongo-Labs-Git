@@ -1,0 +1,31 @@
+NIHONGO LAB / PHASE 6D / N1 VOCABULARY
+
+Cumulative study pool: 2776 N1, 1727 N2, 2167 N3, 668 N4, 718 N5 entries (8056 in all),
+using the existing reviewed vocabulary lessons. These are course study lists,
+not an official exhaustive JLPT syllabus.
+
+Easy: two patterns; vocabulary to meaning and meaning to vocabulary. About 60% N1
+words in lesson order, with N2, N3, N4 and N5 review (about 10% each) continuing
+on their own cursors. Sizes: 10-180 questions, 30 seconds each.
+Medium: six patterns; meanings and hiragana readings in both directions, word
+formation and natural usage. About 60% N1. Sizes: 10-110 questions, 45 seconds each.
+Hard: nine patterns; the six above placed in sentences, plus sentence blanks,
+closest meaning and opposite meaning. About half N1. The last 2-3 questions go
+beyond N1, to words outside our lessons. Sizes: 10-95 questions, 60 seconds each.
+Untimed practice is available.
+
+Wrong choices for N1 words are words picked to tempt: a shared kanji, a similar
+sound, the opposite, or the same topic. They were drafted by program and then read
+word by word with AI help, removing any that could also be right. Usage, prefix,
+suffix, sentence, synonym and antonym questions are original writing made with AI
+help, then answered blind by separate AI reviewers and repaired. Wrong readings and
+missing-kanji choices are made by program and checked against JMdict, so none is an
+accepted answer. No person has proofread them. Review questions come from the
+existing N2, N3, N4 and N5 banks.
+
+Strictly above 80% unlocks the next set. At 80% or below, retry the same
+questions and options. Scores are practice accuracy, not official JLPT
+scores. Data and saved progress use a separate N1 vocabulary browser namespace.
+
+Dictionary facts retain existing EDRDG attribution: https://www.edrdg.org/edrdg/licence.html
+Original learning content: © 2026 Nihongo Lab, all rights reserved.

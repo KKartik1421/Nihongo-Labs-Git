@@ -1,0 +1,39 @@
+NIHONGO LAB / PHASE 5A / N2 KANJI
+
+404 new lessons: 396 Nihongo Master entries plus 派, 策, 患, 籍, 跡, 瓶, 缶 and 隻
+from JLPT Sensei. The remaining entries on both lists already have N4 or N3 lessons.
+Our 103 N5 + 183 N4 + 345 N3 + 404 N2 lessons cover 1,035 unique characters.
+42 characters appear only in the Nihongo Master N2 list; some newer lists place them at N1.
+These are transparent study-source choices, not an official exhaustive syllabus.
+
+Study references:
+Nihongo Master - https://www.nihongomaster.com/jlpt-n2-kanji-list - 400
+JLPT Sensei - https://jlptsensei.com/jlpt-n2-kanji-list/ - 374
+Pinned community JLPT labels - https://github.com/davidluzgouveia/kanji-data - 367
+Kanji-Index - https://kanji-index.net/jlpt/n2/ - 369
+
+The published lists were read in a browser on 2026-12-22.
+
+Character readings and stroke counts: pinned KANJIDIC2.
+All example spellings and kana readings checked with JMdict.
+Original character notes, word notes, selections and edited meanings: Nihongo Lab.
+KANJIDIC2 and JMdict: copyright James William Breen and EDRDG, CC BY-SA 4.0.
+https://www.edrdg.org/edrdg/licence.html
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Stroke artwork: KanjiVG, copyright Ulrich Apel and contributors, CC BY-SA 3.0.
+Original geometry retained with site colours, numbering and playback.
+https://kanjivg.tagaini.net/
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Pinned dictionaries: 3.6.2+20261208010459. KanjiVG: r20260714.
+kanjidic2-all.json.tgz - https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261208010459/kanjidic2-all-3.6.2+20261208010459.json.tgz
+SHA-256 d659917bf825501ce0c688e4161756e9c58c0b727a78ed2fb8f6fa075d385933
+jmdict-eng.json.tgz - https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261208010459/jmdict-eng-3.6.2+20261208010459.json.tgz
+SHA-256 e7c338cdec0beea69fc26d6274a41ad9db1a94719ad9b3285df9f2efd41419d0
+kanjivg.zip - https://codeload.github.com/KanjiVG/kanjivg/zip/refs/tags/r20260714
+SHA-256 220782dda2204b0f595c5051e80c5b8505e77bd91e5bfab27cb62a431729a8fc
+
+Jisho and JapanDict links are provided for further learner lookup.
+Dictionary verification used the pinned data, not a claim to have fetched
+every external dictionary page.

@@ -1,0 +1,71 @@
+NIHONGO LAB / PHASE 3D / TASKS 3–5 / N4 VOCABULARY
+
+Scope: Vocabulary Easy, Medium and Hard. Grammar quizzes are a later task.
+668 N4 entries and 718 N5 entries, using the existing reviewed lessons.
+These are course study lists, not an official exhaustive JLPT syllabus.
+
+Easy: vocabulary to meaning, and meaning to vocabulary.
+Medium: all four meaning/reading directions, word formation and natural usage.
+Medium has 456 formation tasks and 64 original usage scenarios.
+Dictionary-checked whole-word reading targets: 1053.
+Course words also matched to Kanji examples: 557.
+Accepted alternative readings are excluded from reading distractors.
+Reading tests do not show the tested reading before finishing.
+Medium offers 10–60 questions, 45 seconds each, or untimed practice.
+Each Medium paper represents all six formats, with varied frequencies,
+targets, word parts, scenarios, order and answer positions. Less-practised
+targets and formation variants receive priority. Both N4 and N5 are included.
+A rolling history avoids repeating the last 30 passed papers; generation
+continues beyond 30 and individual words can return for review.
+
+Hard: all six inherited patterns in richer contexts, plus sentence blanks,
+contextual synonyms and contextual antonyms: nine patterns in every paper.
+Hard offers 10–50 questions, 60 seconds each, or untimed practice.
+The shuffled N4/N5 main section is followed by exactly 2 N3 questions for
+a 10-question paper, or 3 N3 questions for 20–50 questions. The final block
+is shuffled separately and is never mixed back into the main section.
+Stretch bank: 32 independently checked N3 words, absent from the earlier
+course words and readings. Community classifications are not official syllabi.
+Hard also adds two N4 words verified in Bunpro: 着替える and 賛成.
+Hard reading/meaning contexts: 2433 reviewed course/original examples.
+Hard authored/imported units: 633 formations, usage, cloze and word-relationship tasks.
+Previously approved N5 tasks are imported into separate N4 copies.
+N3 and supplementary N4 review links use dictionaries; no future blank
+lesson page is presented as available. Existing course detail links remain.
+Every question has four options and one answer. In meaning-only tasks,
+readings and parts of speech can remain visible. Pronunciation tasks
+withhold the reading or written form being tested until the review.
+Overlapping glosses, common synonyms, identical spellings and homophones
+are excluded from the same option set. Distractors are drawn from the course.
+
+In Easy, both level lists preserve their serial order and finish together.
+All 1,386 lesson entries remain in coverage, including alternate readings
+or related senses that have separate source lessons.
+Easy sizes: 10–100 in steps of 10, plus the final remainder.
+Easy default: 30 seconds per word; 100 questions allow 50 minutes.
+Untimed practice is available. A score strictly above 80% advances.
+At 80% or below, retry the same questions and options before advancing.
+Saved sessions and progress use a separate N4 vocabulary browser namespace.
+
+Results include total and per-level marks, every answer, the lesson note,
+dictionary and detail-page links, and practical advice based on missed words.
+Practice accuracy is not an official JLPT score or next-level readiness.
+Above-level stretch is a Hard-only rule and is not included in Easy.
+
+Easy uses existing course facts. Medium uses original questions checked
+against course examples, pinned JMdict and accessible Bunpro references.
+No copyrighted publisher questions or passages were reproduced.
+The official JLPT sample page redirected to maintenance; its question
+content was not consulted. An inaccessible Bunpro 方 URL was not used.
+https://bunpro.jp/grammar_points/やすい
+https://bunpro.jp/grammar_points/にくい
+https://bunpro.jp/grammar_points/はじめる
+https://bunpro.jp/grammar_points/だす
+https://bunpro.jp/vocabs/着替える
+https://bunpro.jp/vocabs/賛成
+https://jlptsensei.com/jlpt-n3-vocabulary-list/
+https://jlptsensei.com/jlpt-n3-vocabulary-list/page/2/
+https://github.com/jamsinclair/open-anki-jlpt-decks
+https://creativecommons.org/licenses/by-sa/4.0/
+Dictionary facts retain existing EDRDG attribution:
+https://www.edrdg.org/edrdg/licence.html

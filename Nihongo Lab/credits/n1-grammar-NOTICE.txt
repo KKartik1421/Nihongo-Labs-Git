@@ -1,0 +1,30 @@
+NIHONGO LAB / PHASE 6C / N1 GRAMMAR
+
+246 grammar lessons. The JLPT publishes no grammar list; this is a practical study collection.
+
+Base list: JLPT Sensei, 253 points. https://jlptsensei.com/jlpt-n1-grammar-list/
+Left out, already taught: ぶる / ぶって / ぶった (N2 0206)、いずれにしても / いずれにしろ / いずれにせよ (N2 0102)、甲斐もなく（かいもなく） (N2 0044)、くらいなら (N2 0199)、ないとも限らない（ないともかぎらない） (N2 0207)、のなんのって (N2 0213)、折に（おりに） (N2 0198)、てみせる (N2 0203)、というわけだ (N3 0166)、というわけではない (N3 0167)、となると / となれば (N2 0204)、とは (N2 0205)、ってば / ったら (N2 0212)、はさておき (N2 0208)、ずじまい (N2 0201)
+Added (8): ともなると / ともなれば、もそこそこに、ないでもない、ことだし、を頼りに、た分だけ、かというと / かといえば、ひとり～のみならず
+A point was added when at least two lists place it at N1 or lower, or the old official level-1 list has it, and no N5-N2 lesson teaches it.
+
+LISTS COMPARED (read 2026-12-25):
+JLPT Sensei, 253 grammar points. https://jlptsensei.com/jlpt-n1-grammar-list/
+Bunpro Grammar Library, 187 course entries. https://bunpro.jp/grammar_points
+日本語NET, 127 N1 lessons. https://nihongokyoshi-net.com/jlpt-grammars/
+jn1et, 87 index rows. https://jn1et.com/jlpt/
+おにぎり君の日本語発音教室, 206 lessons. https://aiueo.cc/pages_v2/en/grammar/level/1.php
+Old official level-1 list (2002 specification), copied, 99 items. https://www7a.biglobe.ne.jp/nifongo/data/l1_kino.html
+The 2002 specification was read in a copy on a teacher's website, not in the original book.
+Official test-specifications policy: https://samplequestions.jlpt.jp/e/reference/pdf/guidebook_s_e.pdf#page=10
+
+Source access: only the list of JLPT Sensei was read, not its lesson pages; its links are catalog entries.
+Matching lesson pages of 日本語NET and おにぎり君の日本語発音教室 were read for meaning and connection.
+Seventy points had no matching lesson page and rest on the lists and editorial knowledge.
+Names, levels, meanings and connections are facts taken from these sources. No example sentence was copied.
+
+Example policy: one usage, six examples; two usages, four each; three or more usages, two each; each comparison, two.
+Explanations, examples, translations, notes and comparisons were written for Nihongo Lab.
+Original learning content: © 2026 Nihongo Lab, all rights reserved.
+
+Kana was drafted with SudachiPy 0.7.0 / SudachiDict-small 20261015 and then reviewed.
+https://github.com/WorksApplications/SudachiPy

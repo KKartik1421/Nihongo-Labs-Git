@@ -1,0 +1,34 @@
+NIHONGO LAB / PHASE 5D / N2 GRAMMAR
+
+Cumulative study pool: 216 N2 lessons (273 usages), with 182 N3 (316), 132 N4 (294) and
+84 N5 lessons (169 usages) for review. These are course study lists, not an official
+exhaustive JLPT syllabus.
+
+Easy: four patterns; meaning and function, particles, conjugation, connection and formation.
+About 70% of each paper follows the N2 usages in lesson order; N3, N4 and N5 review usages
+(about 10% each) continue on their own cursors and return across rounds.
+Easy sizes: 10-130 questions, 40 seconds each; the final short range finishes N2.
+
+Medium: ten patterns; adds form selection, sentence order, dialogue, comparisons, corrections and
+statement combinations. Every paper is mixed afresh: about 60% N2, with N3, N4 and N5 review.
+Medium sizes: 10-80 questions, 75 seconds each.
+
+Hard: seventeen patterns; adds linked passages, contexts, rewriting, translation and situations.
+About 60% N2, with N3, N4 and N5 review. The last two questions (sets of 10) or three are N1
+stretch questions on 27 N1 points; their level follows the JLPT Sensei N1 list, a community
+list, not an official one.
+Hard sizes: 10-70 questions, 90 seconds each.
+
+The small kana in the review are placed with the help of JMdict (Electronic Dictionary Research
+and Development Group, EDRDG licence: https://www.edrdg.org/edrdg/licence.html).
+
+Meaning questions use our lesson examples and new sentences. All wrong
+choices and all written questions are original, checked
+with AI help and not by a native-speaking examiner.
+
+Strictly above 80% unlocks the next set. At 80% or below, retry the same questions and
+options. Scores are practice accuracy, not official JLPT scores. Saved progress uses a
+separate N2 grammar browser namespace and is never sent to a server.
+
+Grammar references: our lesson pages and the course references they cite.
+Original learning content: © 2026 Nihongo Lab, all rights reserved.

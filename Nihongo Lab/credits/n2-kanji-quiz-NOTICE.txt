@@ -1,0 +1,38 @@
+NIHONGO LAB / PHASE 5D / N2 KANJI
+
+Cumulative study pool: 404 N2, 345 N3, 183 N4 and 103 N5 characters (1,035 in all).
+These are course study lists, not an official exhaustive JLPT syllabus.
+Easy: three patterns; meanings in both directions, plus complete-word
+hiragana reading in both directions. No complex sentences in Easy.
+Each paper is about 70% N2 in lesson order, with N3, N4 and N5 review
+characters (about 10% each) continuing on their own cursors.
+Cursors move only after a pass.
+
+Medium: five patterns in every set; meanings in both directions, single-kanji word
+reading, compound and in-sentence reading, and choosing the correct spelling of a
+hiragana word, mostly inside original sentences. About 60% N2 with N3, N4 and N5
+review. Spelling choices follow the official 表記 style: look-alike kanji, same-sound
+kanji and wrong okurigana; none is a JMdict spelling of the same reading.
+Hard: eight patterns in every set; the five Medium patterns plus a missing kanji in a
+word, the whole word that completes a context, and reading in richer context. About
+half N2 with N3, N4 and N5 review. The last two questions (three from 20 questions)
+preview N1 kanji outside this collection, classified with the community kanji-data
+project (https://github.com/davidluzgouveia/kanji-data); there is no
+official N1 list. Missing-kanji choices never make a JMdict word; word choices are
+real words that do not fit the sentence, reviewed with AI help.
+
+Session sizes: Easy 10-130 questions, 30 seconds each; Medium 10-80, 45 seconds each; Hard 10-70, 60 seconds each. Untimed practice is available.
+
+495 N2 reading words come from the N2 Kanji lessons and are checked against
+pinned JMdict 3.6.2 and KANJIDIC2. Dictionary-valid readings are never used as
+incorrect choices. Incorrect meanings and characters are look-alikes or near topics,
+reviewed with AI help so that only one choice is right. No person has proofread them.
+Look-alike characters were compared through shared KanjiVG components:
+KanjiVG release r20260714, copyright Ulrich Apel and the KanjiVG contributors,
+CC BY-SA 3.0 (https://kanjivg.tagaini.net/).
+
+Strictly above 80% unlocks the next set. Scores are practice accuracy,
+not official JLPT scores. Data and saved progress use a separate N2 browser namespace.
+
+Existing EDRDG terms: https://www.edrdg.org/edrdg/licence.html
+Original learning content: © 2026 Nihongo Lab, all rights reserved.

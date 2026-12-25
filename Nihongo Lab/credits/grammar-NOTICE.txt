@@ -1,0 +1,51 @@
+NIHONGO LAB - GRAMMAR - PHASE 2C / COMPLETE 84-POINT N5 COLLECTION
+Research counts checked 11 December 2026; course completed 12 December 2026
+
+This course uses 84 public JLPT Sensei N5 grammar identifiers as its working
+reference, reordered into a foundation path. All 84 lessons are available.
+Page 1 contains 50 points and page 2 contains the remaining 34. Later table
+pages can contain up to 100 each. No official exhaustive modern JLPT grammar
+syllabus exists, and study resources differ in grouping and level placement.
+
+Count comparison:
+JLPT Sensei: 84 current list entries (the older flashcard promotion says 80).
+https://jlptsensei.com/jlpt-n5-grammar-list/
+Bunpro: 132 linked N5 course entries, counted under its public N5 heading.
+https://bunpro.jp/grammar_points
+NemuFlashcards: 80 points, explicit total and six-deck count sum.
+https://nemuflashcards.com/jlpt/n5/grammar
+
+Explanations, selected meanings, formation summaries, notes, example
+sentences, kana transcriptions and English translations were authored for
+Nihongo Lab. No publisher lesson prose, example collection, images or paid
+material was copied. References are supplied per lesson for cross-checking.
+Bunpro and other sources can place a pattern at a different study level;
+membership here follows the selected 84-point working reference.
+Original learning content: © 2026 Nihongo Lab, all rights reserved.
+Linked publishers retain their own rights. Source links do not imply their
+endorsement of this course. Existing app assets and fonts retain their
+separate source notices and licences.
+
+Sentence-structure comparison references:
+https://guidetojapanese.org/learn/grammar/clause
+https://guidetojapanese.org/learn/grammar/particlesintro
+https://guidetojapanese.org/learn/grammar/question
+https://guidetojapanese.org/learn/grammar/negativeverbs
+https://www.tofugu.com/japanese-grammar/sentences-and-clauses/
+https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/questions-negatives
+
+SVO and SOV describe useful starting patterns, not all possible sentences.
+Topic and grammatical subject are kept distinct. The pronunciation column
+uses romaji plus kana for the spoken pattern; particles は, へ and を are
+shown with their contextual pronunciations wa, e and o. Full example kana
+transcriptions retain standard Japanese spelling conventions.
+
+The detail template is shared across future grammar courses: pattern and
+pronunciation left, meaning centre, formation rules right, followed by
+distinct common applications with two examples each and reference notes.
+Word-class and conjugation guides explain nouns, adjective classes, verb
+groups, stems, te-forms and ta-forms at their relevant lessons. Contextual
+comparisons clarify wa/ga and ni/de. This teaching approach is retained for
+future levels without generating higher-level pages in this phase.
+The completed Phase 2C PDF records the entire collection, decisions, tools,
+fonts, sources and verification once at phase completion.

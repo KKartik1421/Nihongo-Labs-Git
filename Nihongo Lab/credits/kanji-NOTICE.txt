@@ -1,0 +1,53 @@
+Nihongo Lab - Phase 2A Complete N5 data and stroke attribution
+Reviewed 10 December 2026
+
+READINGS AND VOCABULARY
+This collection uses readings and word meanings checked against JapanDict,
+which uses KANJIDIC2 and JMdict. Copyright James William Breen and the
+Electronic Dictionary Research and Development Group (EDRDG).
+https://www.edrdg.org/
+https://www.edrdg.org/edrdg/licence.html
+https://www.edrdg.org/wiki/index.php/KANJIDIC_Project
+https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project
+
+The curated n5-kanji-data.json learning data, as far as it is derived from the dictionaries, is offered under CC BY-SA 4.0. Original learning notes: © 2026 Nihongo Lab, all rights reserved.
+https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Changes: 103 reference kanji selected; the first ten number kanji retain their
+original order and routes. Name readings
+are omitted; English meanings shortened; six to eight word examples and
+original reading notes are supplied per character (822 example slots). Dictionary labels do not imply JLPT official endorsement.
+Readers may share and adapt this data under that licence, with attribution
+and an indication of their changes. The original licensors retain their rights.
+
+STROKE DIAGRAMS
+Original SVGs in assets/kanjivg are copyright Ulrich Apel and KanjiVG
+contributors. Each original file retains its own copyright and licence notice.
+https://kanjivg.tagaini.net/
+https://github.com/KanjiVG/kanjivg
+Licensed under CC BY-SA 3.0:
+https://creativecommons.org/licenses/by-sa/3.0/
+https://creativecommons.org/licenses/by-sa/3.0/legalcode
+Derived diagrams embedded in the 103 kanji lessons use the same licence.
+Changes: geometry extracted into safe inline SVG; display colours, sizes,
+number styling, cumulative steps, ghost outlines and playback added.
+No external SVG code is executed. Original geometry is unchanged.
+
+STUDY COUNT
+103 is a preparation reference from Nihongo Master, not an official syllabus:
+https://www.nihongomaster.com/jlpt-n5-kanji-list
+Other references differ; JLPT Sensei describes about 80:
+https://jlptsensei.com/jlpt-n5-kanji-list/
+The JLPT guidebook FAQ Q7-Q9 explains that exhaustive lists are not published:
+https://www.jlpt.jp/e/reference/pdf/guidebook_s_e.pdf
+
+REFRESH PROCEDURE FOR MAINTAINERS
+Run python scripts/fetch-kanji-references.py from the repository after reviewing
+upstream source terms and entries, compare data/reference-check.json against
+data/n5-kanji.json, resolve any differences, then run node
+scripts/build-n5-kanji.mjs and the browser checks before republishing. Review
+the dictionary snapshot at least monthly while maintaining the published data.
+No automated schedule, background request or visitor tracking is installed.
+
+These data licences do not relicense the site application, fonts, photographs,
+Three.js or other assets. Their existing notices and rights remain separate.

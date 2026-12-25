@@ -1,0 +1,37 @@
+NIHONGO LAB / PHASE 4D / N3 GRAMMAR
+
+Cumulative study pool: 182 N3 lessons (316 usages), with 132 N4 lessons (294 usages)
+and 84 N5 lessons (169 usages) for review. These are course study lists, not an official
+exhaustive JLPT syllabus.
+
+Easy: four patterns; meaning and function, particles, conjugation, connection and formation.
+About 70% of each Easy paper follows the N3 usages in lesson order; N4 and N5 review usages
+(about 15% each) continue on their own cursors and return across rounds.
+Easy sizes: 10-110 questions, 40 seconds each; the final short range finishes N3.
+
+Medium: ten patterns; the four Easy patterns plus grammar form selection, sentence
+rearrangement (★), dialogue completion, similar grammar distinctions, error correction
+and multiple correct statements. Every set is freshly mixed: about 55-65% N3 with N4 and N5
+review, all ten patterns in every set, 10-70 questions at 75 seconds each.
+
+Hard: all seventeen patterns. Adds linked two-blank passages (文章の文法), contextual blanks,
+multiple blanks, sentence transformations, Japanese-English and English-Japanese translation
+and natural usage in a situation. The main block is cumulative (about half N3, the rest N4 and
+N5 review from the approved N4 Hard bank); papers of 20 or more include every pattern.
+The final 2-3 questions are clearly marked N2 stretch questions on 20 N2 grammar points.
+Their N2 level was checked against the JLPT Sensei N2 grammar list (a learning site, not an
+official syllabus); Bunpro could not be read in full and is not claimed as a check.
+Hard sizes: 10-60 questions, 90 seconds each.
+
+N3 meaning questions use our lesson examples (original Nihongo Lab sentences); all wrong
+choices, extra contexts and the particle, connection and Medium items are original writing.
+Matching official JLPT formats (文の文法1, 文の文法2 ★, dialogue frames) were identified from
+the user's N3 workbooks as patterns only; no workbook questions or sentences were used.
+N4 and N5 review questions come unchanged from the approved N4 grammar quiz.
+
+Strictly above 80% unlocks the next set. At 80% or below, retry the same questions and
+options. Scores are practice accuracy, not official JLPT scores. Saved progress uses a
+separate N3 grammar browser namespace and is never sent to a server.
+
+Grammar references: our lesson pages and the course references they cite.
+Original learning content: © 2026 Nihongo Lab, all rights reserved.

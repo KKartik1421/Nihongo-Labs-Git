@@ -1,0 +1,25 @@
+NIHONGO LAB / PHASE 3D / TASK 2 / N4 KANJI
+
+Cumulative study pool: 183 N4 characters and 103 N5 characters.
+Easy: three patterns; meanings in both directions, plus complete-word
+hiragana reading in both directions. No complex sentences in Easy.
+The serial schedule preserves the order within each level and covers all 286.
+Medium: five available formats, a cumulative N4/N5 mix, new dictionary words and original sentence contexts.
+Hard: eight formats, including missing characters, word blanks and contextual readings. N4/N5 main questions are shuffled; the final 2 questions (5-15 total) or 3 questions (20-40 total) assess genuine N3 targets.
+The 24 stretch characters follow community study classifications, not an official exhaustive syllabus. N3 review opens a dictionary until N3 lessons are built.
+Session caps: Easy 80, Medium 50, Hard 40. Default time per question: 30 / 40 / 60 seconds; untimed practice is available.
+Medium/Hard keep a rolling history of 20 passed papers to avoid repeated papers and format sequences. Fresh generation continues beyond that window; individual targets return for spaced review.
+
+Readings are checked against the existing lesson facts and pinned JMdict.
+Words may use on, kun or mixed readings; no compound-only assumption is made.
+Companions beyond N4 receive reading hints. Valid alternative readings are
+excluded from distractors. Each question has four options and one answer.
+
+Strictly above 80% unlocks the next set. Scores are practice accuracy,
+not official JLPT scores or proof of next-level readiness.
+Data and saved progress use a separate N4 browser namespace.
+
+Existing EDRDG terms: https://www.edrdg.org/edrdg/licence.html
+Original learning content: © 2026 Nihongo Lab, all rights reserved.
+Official JLPT pages were under maintenance during the source check;
+no inaccessible question bank is claimed as consulted.

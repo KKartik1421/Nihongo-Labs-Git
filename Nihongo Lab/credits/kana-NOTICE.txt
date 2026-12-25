@@ -1,0 +1,45 @@
+Nihongo Lab - Level 0 Hiragana and Katakana
+Prepared 10 December 2026
+
+PRONUNCIATION AUDIO
+Recordings credited to FUN Japanese Learning.
+Kana Sounds dataset curated by Arsalan Anwari:
+https://huggingface.co/datasets/arsalan-anwari/kana-sounds
+Pinned revision: 6de3a8ad639b29ad2e58276e6ef51038591cb95f
+The dataset expressly declares these recordings CC BY 4.0:
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode
+Original course: https://funjapaneselearning.com/katakana-course/
+
+104 original MP3 files are copied without audio modification. File locations
+are reorganised locally. The same recorded sound serves both writing systems.
+The declared licence provenance is the dataset's Licence and credits section;
+this notice does not assert a separately verified licence notice on the
+original course website. Audio URLs, file sizes and SHA-256 hashes are recorded
+in the authoring asset manifest.
+
+STROKE GEOMETRY
+Copyright Ulrich Apel and the KanjiVG contributors.
+https://kanjivg.tagaini.net/
+https://github.com/KanjiVG/kanjivg
+Pinned revision: 9b39713b8901dbd8ac7fc69d27935168e3e44553
+148 original kana SVG files retain their embedded copyright notices.
+Licensed under Creative Commons Attribution-ShareAlike 3.0:
+https://creativecommons.org/licenses/by-sa/3.0/
+https://creativecommons.org/licenses/by-sa/3.0/legalcode
+Inline diagram adaptations use the same licence. Changes: display colour,
+scale, sequential stroke playback and number styling. Two-character diagrams
+place the original character geometries side by side and continue numbering.
+The small-kana source geometry remains small. Original paths are unchanged.
+
+CHART AND READING REFERENCE
+NHK WORLD-JAPAN, Easy Japanese, Japanese Letters:
+https://www.nhk.or.jp/lesson/en/letters/katakana.html
+46 basic kana, 20 dakuten, 5 handakuten, 33 standard yoon combinations per
+writing system. Romaji uses familiar Hepburn-style spellings; di/du file names
+are displayed as ji/zu for the standard modern pronunciation of ぢ/づ.
+The chart is an original interface, not a copy of NHK graphics or recordings.
+
+Existing application code, photographs, Three.js and fonts retain their
+separate rights and notices. No additional application framework, voice
+service, speech-synthesis dependency or external runtime audio host is used.

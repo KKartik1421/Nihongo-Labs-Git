@@ -1,0 +1,42 @@
+NIHONGO LAB / PHASE 4D / N3 KANJI
+
+Cumulative study pool: 345 N3, 183 N4 and 103 N5 characters (631 in all).
+Easy: three patterns; meanings in both directions, plus complete-word
+hiragana reading in both directions. No complex sentences in Easy.
+Each Easy paper is about 70% N3 targets in lesson order, with N4 and N5
+review characters (about 15% each) continuing on their own cursors.
+Cursors move only after a pass; every N4 and N5 character returns across rounds.
+Medium: five patterns in every set; meanings in both directions, single-kanji
+word reading, compound and in-sentence reading, and choosing the correct
+spelling of a hiragana word, alone or inside a sentence. About 60% N3 with
+N4 and N5 review. Each N3 kanji has a second word with an original sentence.
+Spelling choices follow the official 表記 style: look-alike kanji, same-sound
+kanji and wrong okurigana. No incorrect spelling is a valid JMdict spelling
+of the same reading. Look-alike kanji were found from shared KanjiVG components:
+KanjiVG release r20260714, copyright Ulrich Apel and the KanjiVG contributors,
+CC BY-SA 3.0 (https://kanjivg.tagaini.net/).
+Hard: eight patterns; the five Medium patterns plus choosing the missing kanji
+of a word in context, the whole word that completes a context, and reading in
+richer context. About half N3 with N4 and N5 review. Each N3 kanji has a new,
+longer original context; incorrect kanji never form another real word, and
+incorrect words are real words that do not fit the clues. The final two
+questions (three from 20 questions) preview N2 kanji, classified with the
+community kanji-data list (https://github.com/davidluzgouveia/kanji-data),
+which extends KANJIDIC2 with updated JLPT levels.
+Session sizes: Easy up to 100 questions (30 seconds each); Medium up to 60
+(45 seconds each); Hard up to 50 (60 seconds each). Untimed practice is available.
+
+Every N3 reading word comes from the N3 Kanji lessons and is checked
+against pinned JMdict 3.6.2 and KANJIDIC2. Incorrect readings follow the
+official reading-question style: long or short vowels, voicing marks,
+small っ/ゃゅょ, another real reading of the same kanji, or a near sound.
+Dictionary-valid readings are never used as incorrect choices.
+Companions beyond N3 receive reading hints. Each question has four
+options and one answer.
+
+Strictly above 80% unlocks the next set. Scores are practice accuracy,
+not official JLPT scores. Data and saved progress use a separate N3
+browser namespace.
+
+Existing EDRDG terms: https://www.edrdg.org/edrdg/licence.html
+Original learning content: © 2026 Nihongo Lab, all rights reserved.
