@@ -1,0 +1,6 @@
+Nihongo Lab translator
+
+Word data derived from JMdict, property of the Electronic Dictionary Research and Development Group (https://www.edrdg.org/), used under its licence, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+The selection of common words in translate-words.txt, as far as it is derived from JMdict, is offered under the same licence.
+Lesson sentences in translate-sentences.txt: © 2026 Nihongo Lab, all rights reserved.
+Online look-ups, when switched on, use Jotoba (https://jotoba.de/).

@@ -7,6 +7,9 @@
 **A free Japanese study app for the JLPT, from your first hiragana to N1.**
 No ads, no paywall, and your progress never leaves your own device.
 
+[Why it is different](#-why-nihongo-lab-is-different) · [What is new](#-version-20-the-first-major-update) · [Download](#-download-and-start) · [What comes next](#-the-next-major-update)
+
+![Version](https://img.shields.io/badge/version-2.0-E0A458?style=flat-square)
 ![Levels](https://img.shields.io/badge/levels-Level%200%20to%20N1-008C77?style=flat-square)
 ![Price](https://img.shields.io/badge/price-free%20to%20use-60D0B1?style=flat-square)
 ![Licence](https://img.shields.io/badge/licence-use%20only%2C%20no%20copying-7B5EA7?style=flat-square)
@@ -21,6 +24,39 @@ No ads, no paywall, and your progress never leaves your own device.
 
 Good Japanese courses, textbooks and exam apps cost money that many learners do not have.
 **Nihongo Lab exists so that anyone, anywhere, can prepare for the JLPT without paying for it.**
+
+## 🏯 Why Nihongo Lab is different
+
+Many Japanese apps do one thing well: flashcards, or kanji, or a grammar list, or mock questions. Learners end up
+with four or five of them, a subscription or two, and no single place that knows how they are really doing.
+Nihongo Lab puts the whole road in one place, and joins its parts together.
+
+| What learners often meet elsewhere | What Nihongo Lab does |
+|---|---|
+| One app for kanji, another for words, another for grammar | Kanji, vocabulary, grammar and quizzes for **every level, Level 0 to N1**, linked to each other |
+| The first level is free, the rest is paid | **Everything is free.** No ads, no trial, no locked lessons |
+| Progress kept on a company's server | Your account and progress are **encrypted on your own computer** |
+| "Study 10 minutes a day!", whatever your goal is | A **dated plan** made from your level, your target, your time and your daily hours, and an honest answer when they do not fit |
+| A streak counter | A **study agent** that compares your real pace with your plan, brings back what you missed and changes the plan with you |
+| A score at the end | **Every answer reviewed**, with a link back to the lesson it came from, and advice on what to study next |
+| Translation with no explanation | A translator that shows the reading and explains each word, with **casual, normal and very polite** Japanese |
+| An internet connection needed | Lessons, quizzes, planner and dashboard **work offline** |
+
+**Three things we care about most**
+
+1. **The parts talk to each other.** A word links to its kanji, a kanji shows words that really use it, a quiz answer
+   opens its lesson, and your dashboard sees all of it.
+2. **It tells you the truth.** If two months are not enough for N2, the planner says so. If the translator is unsure,
+   it says so. The JLPT publishes no official lists, and we never pretend that ours are official.
+3. **It is calm.** No points, no pressure and no pop-up offers: a quiet Japanese landscape whose sky changes with your level.
+
+If you want one free place that takes you from あ to N1, plans the road and walks it with you, we believe this is the
+best place to start. Try it, and judge for yourself.
+
+<div align="center">
+<img src="images/lesson.jpg" alt="An N3 kanji lesson: the character, its meaning, its two readings and a note on its use, in front of Mount Fuji." width="49%">
+<img src="images/plan.jpg" alt="A study plan from zero to N3 in about two years, saying the time is more than enough and offering fewer hours or an earlier finish." width="49%">
+</div>
 
 ## 📖 What is inside
 
@@ -45,21 +81,66 @@ words, 242 phrases, antonyms and synonyms, and 310 idioms (which are not really 
 
 ## ✨ Features
 
-- 🧭 **Plan my journey.** Choose your level, your target and your time. You get a dated, week-by-week
-  plan, and an honest warning if the time is too short.
-- 🔐 **A private account.** Your account is created and checked on your own device. Your password is
-  never saved, your data is encrypted on your device, and nothing is sent to a server.
-- 📊 **A dashboard.** Progress by level, bookmarks, a pace graph with a predicted finish date, and a full
-  analysis after five quizzes.
-- 🤝 **A study agent you can name.** It learns your usual study times and weak points, brings missed
-  lessons back for review and tells you when you slip behind. It follows clear rules on your
-  computer; it is not an online AI service.
-- 🗓️ **Daily planner and calendar.** See what to do today, what you did on any date, and set your own
-  events and targets with reminders.
-- 🎬 **Extras, after the basics.** Anime, films, podcasts, reading sites and news suggested for your level,
-  with advice on how to use each one.
-- 🌄 **A sky that moves with your level,** from night on the About page to dusk at N1. If your device asks for reduced
-  motion, the animations stay still.
+### Learn
+
+- 🈁 **Lessons that connect.** 2,181 kanji, 8,056 words and 860 grammar points, each on a page of its own.
+- 📝 **15 quizzes in three difficulties.** Papers grow with each level, up to 180 questions at N1. Hard papers end with a
+  few questions from beyond your level; miss one, and you are told it was a stretch, not a weakness.
+- 🌏 **Idioms, opposites and everyday phrases** in Level 0, for the Japanese that lists leave out.
+
+### Plan
+
+- 🧭 **Plan my journey.** Choose your level, your target, your time and your daily hours, or let the agent choose the
+  hours. You get a dated, week-by-week plan with the number of kanji, words, grammar points and quizzes.
+- 🗓️ **Daily planner and calendar.** What to do today, what you did on any date, and your own events and targets with reminders.
+
+### Be guided
+
+- 🤝 **A study agent you can name.** It learns your usual study times and weak points, brings missed lessons back for
+  review, praises you when you pass your daily target and tells you when you slip behind.
+- 📊 **A dashboard.** Progress by level, bookmarks, a pace graph with a predicted finish date, and a full analysis after five quizzes.
+- 🎬 **Extras, after the basics.** Anime, films, podcasts, reading sites and news for your level, with advice on how to use each one.
+
+### Translate and ask
+
+- 訳 **English to Japanese and back**, with the reading, romaji and an explanation of each word.
+- **Three levels of politeness.** The same request can be casual, normal, or office keigo.
+- **Every form** of a verb or adjective, and short answers to questions about grammar and the JLPT.
+- **It listens.** Correct it once, and it remembers your version. Your past translations are kept on your device.
+- **No cheating.** It goes quiet while a quiz is open.
+
+<div align="center">
+<img src="images/translator.jpg" alt="The translator turning an English sentence into natural Japanese, with its kana reading and romaji." width="49%">
+<img src="images/dashboard.jpg" alt="A learner's dashboard with the study agent, today's lesson and study time, beside a Japanese castle at dusk." width="49%">
+</div>
+
+> The agent and the translator follow written rules on your own computer. They are **not** an online AI service, and they are
+> not always right. The translator is strongest on everyday and exam-style sentences, and weakest on long casual Japanese.
+
+## 🆕 Version 2.0: the first major update
+
+*December 2026*
+
+**New**
+- **The translator.** English and Japanese in both directions, trained on sentences from N5 to N1, news, seminars, school
+  life, casual speech, idioms and business Japanese. With conjugation, questions, corrections and a searchable history.
+- **Daily study hours** in Plan my journey, from 30 minutes to 8 hours or more, or **Auto**. The agent tells you when your hours are
+  more than enough, or not enough, and adjusts the plan as you go.
+- **Study elsewhere** counts too: add time from a book or a class to your day.
+- **A Japanese phrase** of encouragement each time you sign in.
+- **Feedback that reaches us.** Write to us from the bottom of the home page.
+
+**Better**
+- A calmer dashboard with three tabs: Today, My progress and For you.
+- Pop-ups in soft glass: the page behind them blurs, and clears again when they close.
+- Smoother page changes, sign-in and sky, with a clearer sun on N1 and N2 lessons.
+
+**Fixed**
+- **Signing in with a mouse.** In 1.0, a click inside the login form cleared the password. If you had trouble signing in, this update is for you.
+- A quiz score could be saved as empty after a very quick retry.
+
+**Updating from 1.0:** close the app, download the new ZIP and use the new folder instead of the old one. Your account and
+progress stay, because they are kept apart from the app. Save a backup from your dashboard first, to be safe.
 
 ## 🚀 Download and start
 
@@ -70,7 +151,7 @@ words, 242 phrases, antonyms and synonyms, and 310 idioms (which are not really 
 3. Create your account. Your study agent then asks a few questions, and starts following your progress
    when you press **Track my progress**.
 
-Nihongo Lab opens in its own window. There is nothing to install and it works offline. Close the window
+Nihongo Lab opens in its own window. There is nothing to install. It works offline, except for links to other sites, word look-ups and feedback. Close the window
 to close the app. Keep `Nihongo Lab.exe` and `nihongo-lab.dat` together in the same folder.
 
 > [!NOTE]
@@ -112,6 +193,18 @@ Level 0  →  N5  →  N4  →  N3  →  N2  →  N1        (in each level: kanj
 - Quizzes are cumulative: each level also revises the levels below it.
 - Hard papers end with a few questions from beyond your level, as a preview.
 
+## 🔒 Your privacy
+
+| What | Where it goes |
+|---|---|
+| Your account, photo, progress and calendar | Encrypted, and kept on your own computer only |
+| Your password | Never saved and never sent |
+| Your translations and corrections | On your own computer, but **not** encrypted: other people who use the app on the same computer account can see them |
+| A single Japanese word the translator does not know | Looked up at the public dictionary [Jotoba](https://jotoba.de/). You can switch this off |
+| Feedback, **only when you press Send** | Your name, email and message travel by email through [Web3Forms](https://web3forms.com/), which also keeps a copy for a time |
+
+There is no tracking, no advertising and no server of ours.
+
 ## ⚖️ Free to use, not to copy
 
 You are welcome to **study with** Nihongo Lab. You may **not** copy, change, host or republish it, or
@@ -125,26 +218,37 @@ These open projects made Nihongo Lab possible, and they keep their own licences:
 
 | Source | Used for | Licence |
 |---|---|---|
-| [JMdict & KANJIDIC2](https://www.edrdg.org/) (EDRDG) | Readings and dictionary meanings | CC BY-SA 4.0 |
+| [JMdict & KANJIDIC2](https://www.edrdg.org/) (EDRDG) | Readings, dictionary meanings and the translator's words | CC BY-SA 4.0 |
 | [KanjiVG](https://kanjivg.tagaini.net/) by Ulrich Apel and contributors | Stroke-order diagrams | CC BY-SA 3.0 |
 | [Open Anki JLPT decks](https://github.com/jamsinclair/open-anki-jlpt-decks), from [Tanos](https://www.tanos.co.uk/jlpt/) lists | Starting point for word selection | MIT |
 | [Kana Sounds](https://huggingface.co/datasets/arsalan-anwari/kana-sounds), recordings by FUN Japanese Learning | Kana audio | CC BY 4.0 |
+| [Jotoba](https://jotoba.de/) | Optional online word look-ups | Service of its owners |
 | [Three.js](https://threejs.org/) | Home page 3D effect | MIT |
 | [DM Sans](https://fonts.google.com/specimen/DM+Sans) and [Barlow Condensed](https://fonts.google.com/specimen/Barlow+Condensed) | Fonts | SIL OFL 1.1 |
 
 Full credits are in the [credits](Nihongo%20Lab/credits) folder and on the pages of the app.
 
-## 🌱 Roadmap
+## 🔭 The next major update
+
+These come next. We do not promise dates; each one is released when it is good enough to study with.
+
+- 📄 **Reading model papers.** Complete reading papers in the style of the exam, with original texts, one sitting at a time.
+- 🌐 **A website version**, so that Nihongo Lab also works on phones and tablets, with nothing to download.
+- ✉️ **Email verification and a recovery email**, planned together with the website.
+
+## 🌱 Future plans
+
+- 🎧 **Listening practice:** conversations and short talks, from slow and clear to natural speed.
+- 🗻 **Beyond JLPT:** kanji, words and grammar that no level asks for, but Japan still uses.
+- 訳 **A stronger translator:** more sentence patterns, above all for long and casual Japanese.
+
+**Done so far**
 
 - [x] Level 0 and N5 to N1: lessons and quizzes
 - [x] Planner, dashboard, study agent and calendar
-- [ ] Model papers
-- [ ] Listening practice
-- [ ] Translation helper
-- [ ] A website version, for phones and tablets too
-- [ ] Beyond JLPT: kanji, words and grammar outside the exam
+- [x] Translator
 
-Found a mistake? Please [open an issue](https://github.com/KKartik1421/Nihongo-Labs-Git/issues).
+Found a mistake, or have an idea? Use the feedback form on the home page of the app, or [open an issue](https://github.com/KKartik1421/Nihongo-Labs-Git/issues).
 
 > [!IMPORTANT]
 > Nihongo Lab is an independent project. It is **not affiliated with** the Japan Foundation, JEES or the
