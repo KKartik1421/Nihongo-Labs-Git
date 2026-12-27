@@ -7,9 +7,9 @@
 **A free Japanese study app for the JLPT, from your first hiragana to N1.**
 No ads, no paywall, and your progress never leaves your own device.
 
-[Why it is different](#-why-nihongo-lab-is-different) · [What is new](#-version-20-the-first-major-update) · [Download](#-download-and-start) · [What comes next](#-the-next-major-update)
+[Why it is different](#-why-nihongo-lab-is-different) · [What is new](#-version-21) · [Download](#-download-and-start) · [What comes next](#-the-next-major-update)
 
-![Version](https://img.shields.io/badge/version-2.0-E0A458?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.1-E0A458?style=flat-square)
 ![Levels](https://img.shields.io/badge/levels-Level%200%20to%20N1-008C77?style=flat-square)
 ![Price](https://img.shields.io/badge/price-free%20to%20use-60D0B1?style=flat-square)
 ![Licence](https://img.shields.io/badge/licence-use%20only%2C%20no%20copying-7B5EA7?style=flat-square)
@@ -70,7 +70,8 @@ best place to start. Try it, and judge for yourself.
 | **Total** | **2,181** | **8,056** | **860** | **15 quizzes, each Easy, Medium and Hard** |
 
 **Level 0, for the first steps:** hiragana and katakana with stroke diagrams and audio, 1,183 everyday
-words, 242 phrases, antonyms and synonyms, and 310 idioms (which are not really Level 0 at all).
+words, 242 phrases, antonyms and synonyms, and 310 idioms (which are not really Level 0 at all). You need all the kana, but
+about 100 words and 10 phrases are enough to move on to N5.
 
 - **Kanji** lessons show readings, meanings, animated stroke order and words in sentences.
 - **Vocabulary** lessons give the reading, meaning, usage and at least five example sentences.
@@ -88,10 +89,19 @@ words, 242 phrases, antonyms and synonyms, and 310 idioms (which are not really 
   few questions from beyond your level; miss one, and you are told it was a stretch, not a weakness.
 - 🌏 **Idioms, opposites and everyday phrases** in Level 0, for the Japanese that lists leave out.
 
+### Practise and remember
+
+- 🔎 **Search everything.** One box finds any lesson by kanji, kana, romaji or English.
+- 🃏 **Flashcards.** Lessons you studied, starred or missed in a quiz come back after 3, 7, 14, 30, 60 and 120 days.
+- ⭐ **My words.** Press the star on any lesson to keep it in your own list.
+- ✍️ **Writing practice.** Write kana and all 2,181 kanji by hand; every stroke is checked for place, direction and order.
+- 👀 **Easily confused pairs.** 53 sets, such as 待 and 持, 暑い and 熱い, は and が, side by side.
+
 ### Plan
 
 - 🧭 **Plan my journey.** Choose your level, your target, your time and your daily hours, or let the agent choose the
   hours. You get a dated, week-by-week plan with the number of kanji, words, grammar points and quizzes.
+- ⛩️ **Start here.** Every lesson list ticks what you have covered and marks where to begin next.
 - 🗓️ **Daily planner and calendar.** What to do today, what you did on any date, and your own events and targets with reminders.
 
 ### Be guided
@@ -99,6 +109,7 @@ words, 242 phrases, antonyms and synonyms, and 310 idioms (which are not really 
 - 🤝 **A study agent you can name.** It learns your usual study times and weak points, brings missed lessons back for
   review, praises you when you pass your daily target and tells you when you slip behind.
 - 📊 **A dashboard.** Progress by level, bookmarks, a pace graph with a predicted finish date, and a full analysis after five quizzes.
+- 🗺️ **Study maps.** One square for every kanji, word and grammar point. It lights up in the colour of its season when you study it.
 - 🎬 **Extras, after the basics.** Anime, films, podcasts, reading sites and news for your level, with advice on how to use each one.
 
 ### Translate and ask
@@ -117,9 +128,39 @@ words, 242 phrases, antonyms and synonyms, and 310 idioms (which are not really 
 > The agent and the translator follow written rules on your own computer. They are **not** an online AI service, and they are
 > not always right. The translator is strongest on everyday and exam-style sentences, and weakest on long casual Japanese.
 
-## 🆕 Version 2.0: the first major update
+## 🆕 Version 2.1
 
 *December 2026*
+
+**New**
+- **Practice**, a new page with flashcards, My words, writing practice and easily confused pairs.
+- **Search everything**, from every page with the main menu.
+- **Study maps** for kanji, vocabulary and grammar on your dashboard. Drag a level sideways, and click a square to open its lesson.
+- **Start here:** ticks and a small gate in every lesson list show what you have covered and what comes next.
+- **A season for every level:** cherry blossom at N5, fresh green at N4, ginkgo at N3, maple at N2 and snow at N1.
+- **Reading comfort:** larger text, and a switch that hides the readings so you can test yourself.
+- **A welcome note** for new learners, which leads to Plan my journey.
+
+**Better**
+- **Level 0 is lighter.** All hiragana and katakana count, and about 100 words and 10 phrases are enough before N5.
+- **Your recovery code is harder to lose.** Save it as a file, or make a new one with your password. If the password and the code are both gone,
+  **Start over** clears that account so you can begin again.
+- **The translator** shows a cleaner romaji line under its Japanese, and keeps track of who does what in longer sentences.
+- Plan my journey tells you when your agent is not active yet, and fits half-width windows better.
+
+**Fixed**
+- **Lessons opened from a list were not counted.** In 2.0 your progress, calendar and pace could show less than you really studied. Lessons missed
+  then count as soon as you open them again.
+
+<div align="center">
+<img src="images/study-map.jpg" alt="The vocabulary study map: rows of small squares for each level, lit in cherry pink, fresh green and ginkgo yellow." width="60%">
+</div>
+
+**Updating from an older version:** close the app, download the new ZIP and use the new folder instead of the old one. Your account and
+progress stay, because they are kept apart from the app. Save a backup from your dashboard first, to be safe.
+
+<details>
+<summary><b>Version 2.0: the first major update</b> (December 2026)</summary>
 
 **New**
 - **The translator.** English and Japanese in both directions, trained on sentences from N5 to N1, news, seminars, school
@@ -139,8 +180,7 @@ words, 242 phrases, antonyms and synonyms, and 310 idioms (which are not really 
 - **Signing in with a mouse.** In 1.0, a click inside the login form cleared the password. If you had trouble signing in, this update is for you.
 - A quiz score could be saved as empty after a very quick retry.
 
-**Updating from 1.0:** close the app, download the new ZIP and use the new folder instead of the old one. Your account and
-progress stay, because they are kept apart from the app. Save a backup from your dashboard first, to be safe.
+</details>
 
 ## 🚀 Download and start
 
@@ -177,8 +217,8 @@ The pages fit small screens, but a phone cannot run this download. A website ver
 
 > [!IMPORTANT]
 > Your account lives only on the computer where you made it. If you lose both your password and your
-> recovery code, it cannot be restored, so save a backup from your dashboard now and then. A backup also
-> moves your account to another computer.
+> recovery code, nobody can open it again; you can only start over. Keep the code safe, and save a backup from your dashboard
+> now and then. A backup opens with its password and also moves your account to another computer.
 
 ### Suggested path
 
@@ -199,7 +239,7 @@ Level 0  →  N5  →  N4  →  N3  →  N2  →  N1        (in each level: kanj
 |---|---|
 | Your account, photo, progress and calendar | Encrypted, and kept on your own computer only |
 | Your password | Never saved and never sent |
-| Your translations and corrections | On your own computer, but **not** encrypted: other people who use the app on the same computer account can see them |
+| Your translations, corrections, and anything you save without signing in | On your own computer, but **not** encrypted: other people who use the app on the same computer account can see them |
 | A single Japanese word the translator does not know | Looked up at the public dictionary [Jotoba](https://jotoba.de/). You can switch this off |
 | Feedback, **only when you press Send** | Your name, email and message travel by email through [Web3Forms](https://web3forms.com/), which also keeps a copy for a time |
 
@@ -247,6 +287,7 @@ These come next. We do not promise dates; each one is released when it is good e
 - [x] Level 0 and N5 to N1: lessons and quizzes
 - [x] Planner, dashboard, study agent and calendar
 - [x] Translator
+- [x] Flashcards, writing practice, search and study maps
 
 Found a mistake, or have an idea? Use the feedback form on the home page of the app, or [open an issue](https://github.com/KKartik1421/Nihongo-Labs-Git/issues).
 

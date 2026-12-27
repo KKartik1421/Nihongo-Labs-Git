@@ -1,0 +1,3 @@
+Nihongo Lab search
+
+search-index.txt lists the lessons of this app: the word or kanji, its reading and a short meaning. It is taken from the lesson data, so the sources and licences named in the notices for each level's kanji, vocabulary and grammar apply to it as well.
