@@ -1,0 +1,47 @@
+The files in the folder "translator" are other people's work, used under their own licences. Only model.gguf was changed.
+
+1. model.gguf
+CAT-Translate 0.8B by CyberAgent AI Lab, made from Sarashina2.2 0.5B by SB Intuitions.
+https://huggingface.co/cyberagent/CAT-Translate-0.8b
+https://huggingface.co/sbintuitions/sarashina2.2-0.5b
+Changed by Nihongo Lab in December 2026: trained further on Japanese and English sentence pairs.
+Part of those pairs come from Tatoeba (https://tatoeba.org/), CC BY 2.0 FR
+(https://creativecommons.org/licenses/by/2.0/fr/), through OPUS (https://opus.nlpl.eu/):
+J. Tiedemann, 2012, Parallel Data, Tools and Interfaces in OPUS, LREC 2012.
+The makers named here have not checked or approved this changed model.
+
+2. The better translator (only if you choose to download it; kept in your Windows user folder, not here)
+CAT-Translate 7B by CyberAgent AI Lab, MIT License (the text below).
+https://huggingface.co/cyberagent/CAT-Translate-7b
+Smaller 4-bit copy made by mradermacher: https://huggingface.co/mradermacher/CAT-Translate-7b-GGUF
+Changed by Nihongo Lab in December 2026: the word scores in that copy are corrected after the download, and a
+separate file with our own further training is added. That training used the kinds of sentence pairs named in 1.,
+including Tatoeba (CC BY 2.0 FR). The makers named here have not checked or approved this changed model.
+
+3. llama-server.exe and the other files
+llama.cpp: https://github.com/ggml-org/llama.cpp
+libomp.dll is LLVM OpenMP; its licence is in LLVM-OPENMP-LICENSE.txt.
+
+MIT License
+
+Copyright (c) 2026 CyberAgent AI Lab
+Copyright (c) 2025 SB Intuitions
+Copyright (c) 2023-2026 The ggml authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

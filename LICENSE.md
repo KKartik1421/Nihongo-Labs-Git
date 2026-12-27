@@ -39,6 +39,9 @@ These parts are not ours. Nothing above limits the rights their own licences giv
 | KanjiVG, © Ulrich Apel and contributors, and the stroke diagrams adapted from it | stroke diagrams in the app | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | Open Anki JLPT decks, © 2020 Jamie Sinclair, from Tanos lists | starting point for word selection | MIT, `Nihongo Lab/credits/VOCAB-CORPUS-LICENSE.txt` |
 | Kana recordings by FUN Japanese Learning, via the Kana Sounds dataset | kana sounds in the app | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| CAT-Translate 0.8B and 7B, © CyberAgent AI Lab, on which our trained translation models are built | translator | MIT, `Nihongo Lab/credits/TRANSLATION-MODEL-LICENSE.txt` |
+| llama.cpp, © The ggml authors, with the LLVM OpenMP library | runs the translation models | licence files in `Nihongo Lab/credits/` |
+| Tatoeba sentence pairs, through OPUS | part of the training of the translation models | [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/) |
 | Three.js | home page effect | MIT, `Nihongo Lab/credits/THREE-LICENSE.txt` |
 | DM Sans and Barlow Condensed | fonts in the app | SIL OFL 1.1, licence files in `Nihongo Lab/credits/` |
 

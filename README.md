@@ -7,9 +7,9 @@
 **A free Japanese study app for the JLPT, from your first hiragana to N1.**
 No ads, no paywall, and your progress never leaves your own device.
 
-[Why it is different](#-why-nihongo-lab-is-different) · [What is new](#-version-21) · [Download](#-download-and-start) · [What comes next](#-the-next-major-update)
+[Why it is different](#-why-nihongo-lab-is-different) · [What is new](#-version-22-a-major-update) · [The model](#-the-translation-model-in-detail) · [Download](#-download-and-start) · [What comes next](#-the-next-major-update)
 
-![Version](https://img.shields.io/badge/version-2.1-E0A458?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.2-E0A458?style=flat-square)
 ![Levels](https://img.shields.io/badge/levels-Level%200%20to%20N1-008C77?style=flat-square)
 ![Price](https://img.shields.io/badge/price-free%20to%20use-60D0B1?style=flat-square)
 ![Licence](https://img.shields.io/badge/licence-use%20only%2C%20no%20copying-7B5EA7?style=flat-square)
@@ -39,8 +39,8 @@ Nihongo Lab puts the whole road in one place, and joins its parts together.
 | "Study 10 minutes a day!", whatever your goal is | A **dated plan** made from your level, your target, your time and your daily hours, and an honest answer when they do not fit |
 | A streak counter | A **study agent** that compares your real pace with your plan, brings back what you missed and changes the plan with you |
 | A score at the end | **Every answer reviewed**, with a link back to the lesson it came from, and advice on what to study next |
-| Translation with no explanation | A translator that shows the reading and explains each word, with **casual, normal and very polite** Japanese |
-| An internet connection needed | Lessons, quizzes, planner and dashboard **work offline** |
+| Translation with no explanation | A translator with **its own language model, trained further for this app**, that shows the reading, explains each word and speaks **casual, normal and very polite** Japanese |
+| An internet connection needed | Lessons, quizzes, planner, dashboard and **the translation model work offline** |
 
 **Three things we care about most**
 
@@ -114,7 +114,10 @@ about 100 words and 10 phrases are enough to move on to N5.
 
 ### Translate and ask
 
-- 訳 **English to Japanese and back**, with the reading, romaji and an explanation of each word.
+- 訳 **English to Japanese and back**, by a language model that runs on your own computer, with the reading, romaji and an explanation of each word.
+- **It asks when a sentence is unclear.** "I'm not buying it" can be about shopping or about trust, so it asks which one you mean.
+- **"Check it"** translates an answer back, so you can see whether the meaning survived.
+- **It teaches.** Save an answer to your flashcards, or open the lessons for the words in it.
 - **Three levels of politeness.** The same request can be casual, normal, or office keigo.
 - **Every form** of a verb or adjective, and short answers to questions about grammar and the JLPT.
 - **It listens.** Correct it once, and it remembers your version. Your past translations are kept on your device.
@@ -125,12 +128,118 @@ about 100 words and 10 phrases are enough to move on to N5.
 <img src="images/dashboard.jpg" alt="A learner's dashboard with the study agent, today's lesson and study time, beside a Japanese castle at dusk." width="49%">
 </div>
 
-> The agent and the translator follow written rules on your own computer. They are **not** an online AI service, and they are
-> not always right. The translator is strongest on everyday and exam-style sentences, and weakest on long casual Japanese.
+> The study agent follows written rules. The translator uses a language model. Both run on your own computer, **not** on an online AI
+> service, and neither is always right. The translator is weakest on long casual Japanese and rare idioms.
 
-## 🆕 Version 2.1
+## 🆕 Version 2.2: a major update
 
 *December 2026*
+
+**The translator now has a real language model, and we trained it.** Until 2.1 the translator followed patterns we had written by
+hand. In 2.2 it is an LLM (large language model) that we trained further on Japanese and English sentence pairs. It runs on your own
+computer, works offline, and needs no account and no subscription.
+
+**You choose your translator**
+
+| | Included | Better, if you want it |
+|---|---|---|
+| Size | Part of the download | **Another 4.7 GB of space** |
+| Memory while translating | About 1 GB | **About 5 GB.** A computer with 16 GB is best |
+| Time for a sentence | Usually under a second | Usually 2 to 3 seconds, sometimes 10 or more |
+| Right answers in our hardest test | About half | About three in four |
+
+The app asks you once, the first time you open it. **You are free to say no**: the included translator keeps working. You can change your mind at any time in the translator, under **Options and privacy**.
+
+<div align="center">
+<img src="images/better-translator.jpg" alt="The question Do you want a better translator, with the two choices side by side and a warning about the space it needs." width="70%">
+</div>
+
+**Also new**
+- **A loading animation**, so that you can see the translator is working on a long sentence.
+- **It asks which meaning you want** when a phrase has two.
+- **Better Very polite Japanese**, with proper business keigo.
+- **More casual speech and idioms**, and a warning when a word is rude.
+- **"This could be wrong. Check it"** under new translations, and buttons to save an answer to your flashcards or open its lessons.
+- **A reminder to save a backup**, and a line with your version and a link to updates under Account and privacy.
+
+**Better and fixed**
+- The translator opens faster the first time.
+- Larger text and small phone screens: words no longer cover each other.
+- Menus take the colour of the sky behind them.
+- The Back button after signing in from another page works as it should.
+
+## 🧠 The translation model in detail
+
+We did not build a model from nothing; that takes a research laboratory. We took an open model made for exactly this work, and
+**trained it further** with our own material. These are the real numbers.
+
+### How we chose
+
+We looked at about ten offline candidates and tested **four** of them ourselves: CAT-Translate 0.8B, 1.4B, 3.3B and 7B, all by CyberAgent and all
+under the MIT licence. We kept **two**: the smallest, because it is quick on any laptop, and the largest, because it
+translates best.
+
+| Model | Parameters | What we found | Decision |
+|---|---:|---|---|
+| CAT-Translate 0.8B | 0.8 billion | Fast and light | **Included in the app** |
+| CAT-Translate 1.4B | 1.4 billion | No better than 0.8B in our test, and heavier | Not used |
+| CAT-Translate 3.3B | 3.3 billion | Better into Japanese, weaker into English | Not used |
+| CAT-Translate 7B | 7.5 billion | Best in both directions | **Optional download** |
+
+### What we trained
+
+We used LoRA, a method that keeps the original model and trains a smaller set of new parameters beside it.
+
+| | Included model | Better model |
+|---|---:|---:|
+| Parameters in the whole model | 793,048,320 | 7,485,566,976 |
+| **Parameters we trained** | **40,304,640** (about 5%) | **83,886,080** (about 1.1%) |
+| Method | LoRA, rank 64 | QLoRA (4-bit), rank 32 |
+| Sentence pairs used | 257,204 | 22,202 |
+| Training steps | 5,280 | 533 |
+| **Training time** | **About 90 minutes** | **74 minutes** |
+| Hardware | One NVIDIA T4 (Google Colab) | Two NVIDIA T4 (Kaggle) |
+| Size on your disk | 845 MB | 4.54 GB, plus 168 MB of our training |
+
+That is **124 million trained parameters** in the two models that you can use, and a little under three hours of training. We also ran a
+short trial and a second round for each model size with 548 more sentence pairs. The second round did not make either model better, so we left it out.
+
+### What it learned from
+
+| Pairs | Included model | Better model |
+|---|---:|---:|
+| Everyday sentences from [Tatoeba](https://tatoeba.org/) | 202,750 | 9,000 |
+| Example sentences from our own lessons | 45,675 | 6,000 |
+| Lines of spoken dialogue | 3,440 | 3,438 |
+| Phrases and expressions | 2,610 | 1,738 |
+| Practice sentences from N5 to N1, news, school and business | 2,109 | 1,406 |
+| Idioms in use | 620 | 620 |
+
+Rare kinds of sentence were shown two or three times, and those repeats are counted here.
+
+### Did the training help?
+
+Yes, for both, but not equally. We kept 205 difficult sentences out of the training: 50 at N2 to N1 level, and 155 of mostly fast, casual speech.
+The better model answered them before and after, and the answers were marked without showing which was which.
+
+| Better model, right answers | Before training | After training |
+|---|---:|---:|
+| 50 hard sentences (N2 to N1) | 80% | **88%** |
+| 155 mostly casual sentences | 63% | **73%** |
+| **All 205** | 67% | **77%** |
+| English to Japanese | 67% | **79%** |
+| Japanese to English | 67% | **75%** |
+
+The included model gained less: on the 155 casual sentences the whole translator went from 59% to 65%, which is too small a step to be certain. In a separate test of all 205
+sentences it was right 53% of the time.
+
+**Please read these numbers with care.** The sentences were chosen to be hard, so simpler sentences usually go better. The marking was done by AI, not by
+native speakers. And 77% still means that about one hard sentence in four is wrong, which is why the app says so under its answers.
+
+## 🕰️ Earlier versions
+
+<details>
+<summary><b>Version 2.1: practice, search and study maps</b> (December 2026)</summary>
 
 **New**
 - **Practice**, a new page with flashcards, My words, writing practice and easily confused pairs.
@@ -156,8 +265,7 @@ about 100 words and 10 phrases are enough to move on to N5.
 <img src="images/study-map.jpg" alt="The vocabulary study map: rows of small squares for each level, lit in cherry pink, fresh green and ginkgo yellow." width="60%">
 </div>
 
-**Updating from an older version:** close the app, download the new ZIP and use the new folder instead of the old one. Your account and
-progress stay, because they are kept apart from the app. Save a backup from your dashboard first, to be safe.
+</details>
 
 <details>
 <summary><b>Version 2.0: the first major update</b> (December 2026)</summary>
@@ -186,18 +294,30 @@ progress stay, because they are kept apart from the app. Save a backup from your
 
 ### Windows
 
-1. Click the green **Code** button above, choose **Download ZIP**, and **unzip it completely**.
+1. Download **[Nihongo-Lab.zip](https://github.com/KKartik1421/Nihongo-Labs-Git/releases/latest/download/Nihongo-Lab.zip)** (949 MB, with the included translation model) and **unzip it completely**.
 2. Open the folder **Nihongo Lab** and double-click **Nihongo Lab.exe**.
-3. Create your account. Your study agent then asks a few questions, and starts following your progress
+3. Choose your translator. **The better one needs another 4.7 GB**; press **No, keep the included one** if you do not want it.
+4. Create your account. Your study agent then asks a few questions, and starts following your progress
    when you press **Track my progress**.
 
-Nihongo Lab opens in its own window. There is nothing to install. It works offline, except for links to other sites, word look-ups and feedback. Close the window
-to close the app. Keep `Nihongo Lab.exe` and `nihongo-lab.dat` together in the same folder.
+Nihongo Lab opens in its own window. There is nothing to install. It works offline, except for links to other sites, word look-ups, feedback and the optional download. Close the window
+to close the app. Keep `Nihongo Lab.exe`, `nihongo-lab.dat` and the folder `translator` together.
+
+**Need a small download?** The green **Code** button, then **Download ZIP**, gives you the same app in about 85 MB **without** the translation model. Its translator then
+uses our written patterns only, and is much weaker.
+
+**The better translator** is kept in `%LOCALAPPDATA%\Nihongo Lab translator`, apart from the app, so that updates do not download it again. Remove it in the
+translator under **Options and privacy**, or delete that folder while the app is closed. If the download is interrupted, it goes on where it stopped.
 
 > [!NOTE]
 > The first time, Windows may show **"Windows protected your PC"**, because the app is new and does not
 > carry a paid publisher certificate. If you downloaded it from this page, choose **More info**, then
 > **Run anyway**. The app uses Microsoft Edge or Google Chrome to show its window.
+
+### Updating from an older version
+
+Close the app, download the new ZIP and use the new folder instead of the old one. Your account and
+progress stay, because they are kept apart from the app. Save a backup from your dashboard first, to be safe.
 
 ### Mac and Linux
 
@@ -207,7 +327,7 @@ With [Python 3](https://www.python.org/downloads/) installed, open a terminal in
 python3 nihongo-lab.py
 ```
 
-It opens in your browser. Keep the terminal window open while you study. This launcher has only been
+It opens in your browser. The translation model is only available on Windows. Keep the terminal window open while you study. This launcher has only been
 tested on Windows so far, so please [tell us](https://github.com/KKartik1421/Nihongo-Labs-Git/issues)
 if something does not work.
 
@@ -239,8 +359,10 @@ Level 0  →  N5  →  N4  →  N3  →  N2  →  N1        (in each level: kanj
 |---|---|
 | Your account, photo, progress and calendar | Encrypted, and kept on your own computer only |
 | Your password | Never saved and never sent |
+| The sentences you translate | Read by the model on your own computer. They are not sent to an AI service |
 | Your translations, corrections, and anything you save without signing in | On your own computer, but **not** encrypted: other people who use the app on the same computer account can see them |
 | A single Japanese word the translator does not know | Looked up at the public dictionary [Jotoba](https://jotoba.de/). You can switch this off |
+| The better translator, **only if you ask for it** | Downloaded from Hugging Face and GitHub, which, like any website, see your internet address |
 | Feedback, **only when you press Send** | Your name, email and message travel by email through [Web3Forms](https://web3forms.com/), which also keeps a copy for a time |
 
 There is no tracking, no advertising and no server of ours.
@@ -262,6 +384,10 @@ These open projects made Nihongo Lab possible, and they keep their own licences:
 | [KanjiVG](https://kanjivg.tagaini.net/) by Ulrich Apel and contributors | Stroke-order diagrams | CC BY-SA 3.0 |
 | [Open Anki JLPT decks](https://github.com/jamsinclair/open-anki-jlpt-decks), from [Tanos](https://www.tanos.co.uk/jlpt/) lists | Starting point for word selection | MIT |
 | [Kana Sounds](https://huggingface.co/datasets/arsalan-anwari/kana-sounds), recordings by FUN Japanese Learning | Kana audio | CC BY 4.0 |
+| [CAT-Translate](https://huggingface.co/cyberagent/CAT-Translate-7b) 0.8B (built on [Sarashina2.2](https://huggingface.co/sbintuitions/sarashina2.2-0.5b) by SB Intuitions) and 7B, by CyberAgent | The translation models, which we trained further | MIT |
+| [CAT-Translate-7b-GGUF](https://huggingface.co/mradermacher/CAT-Translate-7b-GGUF) by mradermacher | The smaller 4-bit copy of the 7B model | MIT |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | Runs the models on your computer | MIT |
+| [Tatoeba](https://tatoeba.org/), through [OPUS](https://opus.nlpl.eu/) (J. Tiedemann, 2012) | Sentence pairs for the training | CC BY 2.0 FR |
 | [Jotoba](https://jotoba.de/) | Optional online word look-ups | Service of its owners |
 | [Three.js](https://threejs.org/) | Home page 3D effect | MIT |
 | [DM Sans](https://fonts.google.com/specimen/DM+Sans) and [Barlow Condensed](https://fonts.google.com/specimen/Barlow+Condensed) | Fonts | SIL OFL 1.1 |
@@ -280,13 +406,12 @@ These come next. We do not promise dates; each one is released when it is good e
 
 - 🎧 **Listening practice:** conversations and short talks, from slow and clear to natural speed.
 - 🗻 **Beyond JLPT:** kanji, words and grammar that no level asks for, but Japan still uses.
-- 訳 **A stronger translator:** more sentence patterns, above all for long and casual Japanese.
 
 **Done so far**
 
 - [x] Level 0 and N5 to N1: lessons and quizzes
 - [x] Planner, dashboard, study agent and calendar
-- [x] Translator
+- [x] Translator, with a language model trained for this app
 - [x] Flashcards, writing practice, search and study maps
 
 Found a mistake, or have an idea? Use the feedback form on the home page of the app, or [open an issue](https://github.com/KKartik1421/Nihongo-Labs-Git/issues).
