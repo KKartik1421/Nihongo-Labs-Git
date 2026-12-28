@@ -7,9 +7,9 @@
 **A free Japanese study app for the JLPT, from your first hiragana to N1.**
 No ads, no paywall, and your progress never leaves your own device.
 
-[Why it is different](#-why-nihongo-lab-is-different) · [What is new](#-version-22-a-major-update) · [The model](#-the-translation-model-in-detail) · [Download](#-download-and-start) · [What comes next](#-the-next-major-update)
+[Why it is different](#-why-nihongo-lab-is-different) · [What is new](#-version-23-a-minor-improvement) · [The model](#-the-translation-model-in-detail) · [Download](#-download-and-start) · [What comes next](#-the-next-major-update)
 
-![Version](https://img.shields.io/badge/version-2.2-E0A458?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.3-E0A458?style=flat-square)
 ![Levels](https://img.shields.io/badge/levels-Level%200%20to%20N1-008C77?style=flat-square)
 ![Price](https://img.shields.io/badge/price-free%20to%20use-60D0B1?style=flat-square)
 ![Licence](https://img.shields.io/badge/licence-use%20only%2C%20no%20copying-7B5EA7?style=flat-square)
@@ -70,7 +70,7 @@ best place to start. Try it, and judge for yourself.
 | **Total** | **2,181** | **8,056** | **860** | **15 quizzes, each Easy, Medium and Hard** |
 
 **Level 0, for the first steps:** hiragana and katakana with stroke diagrams and audio, 1,183 everyday
-words, 242 phrases, antonyms and synonyms, and 310 idioms (which are not really Level 0 at all). You need all the kana, but
+words, 278 phrases, 230 slang words, antonyms and synonyms, and 330 idioms (which are not really Level 0 at all). You need all the kana, but
 about 100 words and 10 phrases are enough to move on to N5.
 
 - **Kanji** lessons show readings, meanings, animated stroke order and words in sentences.
@@ -87,7 +87,7 @@ about 100 words and 10 phrases are enough to move on to N5.
 - 🈁 **Lessons that connect.** 2,181 kanji, 8,056 words and 860 grammar points, each on a page of its own.
 - 📝 **15 quizzes in three difficulties.** Papers grow with each level, up to 180 questions at N1. Hard papers end with a
   few questions from beyond your level; miss one, and you are told it was a stretch, not a weakness.
-- 🌏 **Idioms, opposites and everyday phrases** in Level 0, for the Japanese that lists leave out.
+- 🌏 **Idioms, opposites, slang and everyday phrases** in Level 0, for the Japanese that lists leave out.
 
 ### Practise and remember
 
@@ -108,7 +108,9 @@ about 100 words and 10 phrases are enough to move on to N5.
 
 - 🤝 **A study agent you can name.** It learns your usual study times and weak points, brings missed lessons back for
   review, praises you when you pass your daily target and tells you when you slip behind.
-- 📊 **A dashboard.** Progress by level, bookmarks, a pace graph with a predicted finish date, and a full analysis after five quizzes.
+- ⏱️ **Short on time?** Tell the agent you have 10, 20 or 40 minutes, and it picks what fits, using your own usual speed.
+- 🧠 **Memory check.** See which lessons are still fresh, which are fading and which are nearly gone. It is an estimate from your study dates.
+- 📊 **A dashboard.** Progress by level, bookmarks, a pace graph with a predicted finish date, your study time against your plan, a report of your last 7 days, and a full analysis after five quizzes.
 - 🗺️ **Study maps.** One square for every kanji, word and grammar point. It lights up in the colour of its season when you study it.
 - 🎬 **Extras, after the basics.** Anime, films, podcasts, reading sites and news for your level, with advice on how to use each one.
 
@@ -131,7 +133,31 @@ about 100 words and 10 phrases are enough to move on to N5.
 > The study agent follows written rules. The translator uses a language model. Both run on your own computer, **not** on an online AI
 > service, and neither is always right. The translator is weakest on long casual Japanese and rare idioms.
 
-## 🆕 Version 2.2: a major update
+## 🆕 Version 2.3: a minor improvement
+
+*December 2026*
+
+A smaller update: a study agent that notices more, everyday slang, and a smoother app. The translation models are the same as in 2.2.
+
+**New**
+- **Slang, in Level 0:** 230 casual, online and rough words in 15 groups, each with its reading, its meaning and a note on who says it. Rude words are marked, so that
+  you understand them without using them.
+- **36 more phrases and 20 more idioms:** keeping a conversation going, on the phone, and kind words.
+- **Three new skills for the study agent:** Short on time?, Memory check, and Your last 7 days.
+- **Study time in the pace graph:** see your minutes for each day or week beside what your plan asks for.
+- **A page change animation.** The page you leave sinks into the background, the next one comes forward, and then its sky begins to move.
+- **A small Home button** at the start of the menu.
+
+**Better**
+- **The study agent judges more fairly.** A review you skipped stays on the list until you do it, one part that falls behind is named even when the rest is fine, and
+  the rest days in your plan no longer break your streak.
+- **Smoother throughout.** A word in Level 0 opens its lesson without a pause, category lists glide open, and the next page is prepared before it is shown.
+- A soft shadow behind the menu and the round buttons makes them easier to see.
+
+**Fixed**
+- Pointing at the sign-in button no longer hides the search and text size buttons.
+
+## 🌟 Version 2.2: the major update
 
 *December 2026*
 
@@ -413,6 +439,7 @@ These come next. We do not promise dates; each one is released when it is good e
 - [x] Planner, dashboard, study agent and calendar
 - [x] Translator, with a language model trained for this app
 - [x] Flashcards, writing practice, search and study maps
+- [x] Slang and more everyday Japanese in Level 0
 
 Found a mistake, or have an idea? Use the feedback form on the home page of the app, or [open an issue](https://github.com/KKartik1421/Nihongo-Labs-Git/issues).
 
