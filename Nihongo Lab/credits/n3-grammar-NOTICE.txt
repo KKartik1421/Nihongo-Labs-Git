@@ -4,6 +4,9 @@ The collection covers all 182 public JLPT Sensei catalog points, numbered
 1–182 across five source pages, the same publisher used for N5 and N4 grammar.
 Combined labels remain single lessons; their distinct uses are explained inside.
 
+Lessons 183–190 were added on 2026-12-29. Real N3 papers from 2010 to 2023 ask these points and
+no lesson taught them. They are our own choice, not part of the catalog: しか～ない、てもおかしくない / ても不思議ではない、おっしゃる・ご覧になる、伺う・申す、させていただけませんか、ようなら / ようだったら、までには、への・からの・にまで
+
 Working reference: https://jlptsensei.com/jlpt-n3-grammar-list/
 Count comparison: https://bunpro.jp/grammar_points (220 N3 course entries)
 Official test-specifications policy: https://samplequestions.jlpt.jp/e/reference/pdf/guidebook_s_e.pdf#page=10

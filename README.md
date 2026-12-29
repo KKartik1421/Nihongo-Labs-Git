@@ -7,9 +7,9 @@
 **A free Japanese study app for the JLPT, from your first hiragana to N1.**
 No ads, no paywall, and your progress never leaves your own device.
 
-[Why it is different](#-why-nihongo-lab-is-different) · [What is new](#-version-23-a-minor-improvement) · [The model](#-the-translation-model-in-detail) · [Download](#-download-and-start) · [What comes next](#-the-next-major-update)
+[Why it is different](#-why-nihongo-lab-is-different) · [What is new](#-version-24-model-papers) · [The model](#-the-translation-model-in-detail) · [Download](#-download-and-start) · [What comes next](#-the-next-major-update)
 
-![Version](https://img.shields.io/badge/version-2.3-E0A458?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.4-E0A458?style=flat-square)
 ![Levels](https://img.shields.io/badge/levels-Level%200%20to%20N1-008C77?style=flat-square)
 ![Price](https://img.shields.io/badge/price-free%20to%20use-60D0B1?style=flat-square)
 ![Licence](https://img.shields.io/badge/licence-use%20only%2C%20no%20copying-7B5EA7?style=flat-square)
@@ -33,7 +33,7 @@ Nihongo Lab puts the whole road in one place, and joins its parts together.
 
 | What learners often meet elsewhere | What Nihongo Lab does |
 |---|---|
-| One app for kanji, another for words, another for grammar | Kanji, vocabulary, grammar and quizzes for **every level, Level 0 to N1**, linked to each other |
+| One app for kanji, another for words, another for grammar | Kanji, vocabulary, grammar and quizzes for **every level, Level 0 to N1**, and model papers for N5 to N3, linked to each other |
 | The first level is free, the rest is paid | **Everything is free.** No ads, no trial, no locked lessons |
 | Progress kept on a company's server | Your account and progress are **encrypted on your own computer** |
 | "Study 10 minutes a day!", whatever your goal is | A **dated plan** made from your level, your target, your time and your daily hours, and an honest answer when they do not fit |
@@ -60,14 +60,14 @@ best place to start. Try it, and judge for yourself.
 
 ## 📖 What is inside
 
-| Level | Kanji | Vocabulary | Grammar | Quizzes |
-|---|---:|---:|---:|---|
-| **N5** | 103 | 718 | 84 | Kanji · Vocabulary · Grammar |
-| **N4** | 183 | 668 | 132 | Kanji · Vocabulary · Grammar |
-| **N3** | 345 | 2,167 | 182 | Kanji · Vocabulary · Grammar |
-| **N2** | 404 | 1,727 | 216 | Kanji · Vocabulary · Grammar |
-| **N1** | 1,146 | 2,776 | 246 | Kanji · Vocabulary · Grammar |
-| **Total** | **2,181** | **8,056** | **860** | **15 quizzes, each Easy, Medium and Hard** |
+| Level | Kanji | Vocabulary | Grammar | Quizzes | Model papers |
+|---|---:|---:|---:|---|---:|
+| **N5** | 103 | 718 | 84 | Kanji · Vocabulary · Grammar | 11 |
+| **N4** | 183 | 668 | 132 | Kanji · Vocabulary · Grammar | 15 |
+| **N3** | 345 | 2,167 | 190 | Kanji · Vocabulary · Grammar | 15 |
+| **N2** | 404 | 1,727 | 216 | Kanji · Vocabulary · Grammar | Coming next |
+| **N1** | 1,146 | 2,776 | 246 | Kanji · Vocabulary · Grammar | Coming next |
+| **Total** | **2,181** | **8,056** | **868** | **15 quizzes, each Easy, Medium and Hard** | **41** |
 
 **Level 0, for the first steps:** hiragana and katakana with stroke diagrams and audio, 1,183 everyday
 words, 278 phrases, 230 slang words, antonyms and synonyms, and 330 idioms (which are not really Level 0 at all). You need all the kana, but
@@ -84,9 +84,10 @@ about 100 words and 10 phrases are enough to move on to N5.
 
 ### Learn
 
-- 🈁 **Lessons that connect.** 2,181 kanji, 8,056 words and 860 grammar points, each on a page of its own.
+- 🈁 **Lessons that connect.** 2,181 kanji, 8,056 words and 868 grammar points, each on a page of its own.
 - 📝 **15 quizzes in three difficulties.** Papers grow with each level, up to 180 questions at N1. Hard papers end with a
   few questions from beyond your level; miss one, and you are told it was a stretch, not a weakness.
+- 📄 **41 model papers for N5, N4 and N3.** Sit a full paper against the clock, in the pattern of the real exam (without listening for now), and then read why every answer is right.
 - 🌏 **Idioms, opposites, slang and everyday phrases** in Level 0, for the Japanese that lists leave out.
 
 ### Practise and remember
@@ -110,7 +111,7 @@ about 100 words and 10 phrases are enough to move on to N5.
   review, praises you when you pass your daily target and tells you when you slip behind.
 - ⏱️ **Short on time?** Tell the agent you have 10, 20 or 40 minutes, and it picks what fits, using your own usual speed.
 - 🧠 **Memory check.** See which lessons are still fresh, which are fading and which are nearly gone. It is an estimate from your study dates.
-- 📊 **A dashboard.** Progress by level, bookmarks, a pace graph with a predicted finish date, your study time against your plan, a report of your last 7 days, and a full analysis after five quizzes.
+- 📊 **A dashboard.** Progress by level, bookmarks, a pace graph with a predicted finish date, your study time against your plan, a report of your last 7 days, your quiz and paper scores over time, and a full analysis after five quizzes or papers.
 - 🗺️ **Study maps.** One square for every kanji, word and grammar point. It lights up in the colour of its season when you study it.
 - 🎬 **Extras, after the basics.** Anime, films, podcasts, reading sites and news for your level, with advice on how to use each one.
 
@@ -133,29 +134,40 @@ about 100 words and 10 phrases are enough to move on to N5.
 > The study agent follows written rules. The translator uses a language model. Both run on your own computer, **not** on an online AI
 > service, and neither is always right. The translator is weakest on long casual Japanese and rare idioms.
 
-## 🆕 Version 2.3: a minor improvement
+## 📄 Version 2.4: model papers
 
 *December 2026*
 
-A smaller update: a study agent that notices more, everyday slang, and a smoother app. The translation models are the same as in 2.2.
+**You can now sit full, timed JLPT-style papers in Nihongo Lab,** with everything except listening. There are 41 of them, for N5, N4 and N3, with 2,423 questions in all.
+
+| Level | Papers | Questions in each | Time | Of these, official practice questions |
+|---|---:|---:|---:|---:|
+| **N5** | 11 | 43 | 60 minutes | 104 of 473 |
+| **N4** | 15 | 57 | 80 minutes | 117 of 855 |
+| **N3** | 15 | 73 | 100 minutes | 118 of 1,095 |
+
+<div align="center">
+<img src="images/model-papers.jpg" alt="A question in an N3 model paper on a glass card, with the time left, four answers and the answer sheet, in front of a university building." width="80%">
+</div>
 
 **New**
-- **Slang, in Level 0:** 230 casual, online and rough words in 15 groups, each with its reading, its meaning and a note on who says it. Rude words are marked, so that
-  you understand them without using them.
-- **36 more phrases and 20 more idioms:** keeping a conversation going, on the phone, and kind words.
-- **Three new skills for the study agent:** Short on time?, Memory check, and Your last 7 days.
-- **Study time in the pace graph:** see your minutes for each day or week beside what your plan asks for.
-- **A page change animation.** The page you leave sinks into the background, the next one comes forward, and then its sky begins to move.
-- **A small Home button** at the start of the menu.
-
-**Better**
-- **The study agent judges more fairly.** A review you skipped stays on the list until you do it, one part that falls behind is named even when the rest is fine, and
-  the rest days in your plan no longer break your streak.
-- **Smoother throughout.** A word in Level 0 opens its lesson without a pause, category lists glide open, and the next page is prepared before it is shown.
-- A soft shadow behind the menu and the round buttons makes them easier to see.
+- **Exam mode.** Two timed sections, as on exam day: vocabulary first, then grammar and reading. When a section ends, you cannot go back to it. Closing the page does not stop the clock.
+- **Check later.** Mark a question you are unsure of, and find it again on the answer sheet.
+- **A full review.** Every question shows the right answer with its reading, its English, why it is right and why the others are not, and a link to a lesson.
+- **Papers and your study agent.** It suggests a new paper once you know most of a level, brings back the lessons you missed, and offers a weak paper again later.
+- **Scores over time,** a new graph on your dashboard for your quizzes and model papers.
+- **Eight more N3 grammar lessons,** for points the exam often asks: しか～ない, ～てもおかしくない, the polite verbs 伺う and ご覧になる, and others. N3 now has 190 grammar lessons.
+- **A place of its own.** The sky of your level changes into a quiet university morning when you open the papers.
 
 **Fixed**
-- Pointing at the sign-in button no longer hides the search and text size buttons.
+- Those eight grammar points had no lesson before, at any level.
+- The home page counted 310 idioms, but there are 330.
+
+**Where the questions come from.** We wrote 2,084 of the 2,423 questions ourselves, in the pattern of the exam. The other 339 are official practice questions, published by the Japan Foundation
+and JEES at [jlpt.jp](https://www.jlpt.jp/e/). **We did not write those.** Each one is marked, names its source, and links to the official paper in your review. All the reading texts are our own.
+
+**Please note.** Listening is not included yet. A result is practice accuracy, not an official JLPT score. AI tools helped us write and check the papers, so if an answer looks wrong to you, please tell us.
+The translation models are the same as in 2.2 and 2.3.
 
 ## 🌟 Version 2.2: the major update
 
@@ -265,6 +277,31 @@ native speakers. And 77% still means that about one hard sentence in four is wro
 ## 🕰️ Earlier versions
 
 <details>
+<summary><b>Version 2.3: slang and a sharper study agent</b> (December 2026)</summary>
+
+A smaller update: a study agent that notices more, everyday slang, and a smoother app. The translation models are the same as in 2.2.
+
+**New**
+- **Slang, in Level 0:** 230 casual, online and rough words in 15 groups, each with its reading, its meaning and a note on who says it. Rude words are marked, so that
+  you understand them without using them.
+- **36 more phrases and 20 more idioms:** keeping a conversation going, on the phone, and kind words.
+- **Three new skills for the study agent:** Short on time?, Memory check, and Your last 7 days.
+- **Study time in the pace graph:** see your minutes for each day or week beside what your plan asks for.
+- **A page change animation.** The page you leave sinks into the background, the next one comes forward, and then its sky begins to move.
+- **A small Home button** at the start of the menu.
+
+**Better**
+- **The study agent judges more fairly.** A review you skipped stays on the list until you do it, one part that falls behind is named even when the rest is fine, and
+  the rest days in your plan no longer break your streak.
+- **Smoother throughout.** A word in Level 0 opens its lesson without a pause, category lists glide open, and the next page is prepared before it is shown.
+- A soft shadow behind the menu and the round buttons makes them easier to see.
+
+**Fixed**
+- Pointing at the sign-in button no longer hides the search and text size buttons.
+
+</details>
+
+<details>
 <summary><b>Version 2.1: practice, search and study maps</b> (December 2026)</summary>
 
 **New**
@@ -320,7 +357,7 @@ native speakers. And 77% still means that about one hard sentence in four is wro
 
 ### Windows
 
-1. Download **[Nihongo-Lab.zip](https://github.com/KKartik1421/Nihongo-Labs-Git/releases/latest/download/Nihongo-Lab.zip)** (949 MB, with the included translation model) and **unzip it completely**.
+1. Download **[Nihongo-Lab.zip](https://github.com/KKartik1421/Nihongo-Labs-Git/releases/latest/download/Nihongo-Lab.zip)** (about 950 MB, with the included translation model) and **unzip it completely**.
 2. Open the folder **Nihongo Lab** and double-click **Nihongo Lab.exe**.
 3. Choose your translator. **The better one needs another 4.7 GB**; press **No, keep the included one** if you do not want it.
 4. Create your account. Your study agent then asks a few questions, and starts following your progress
@@ -329,7 +366,7 @@ native speakers. And 77% still means that about one hard sentence in four is wro
 Nihongo Lab opens in its own window. There is nothing to install. It works offline, except for links to other sites, word look-ups, feedback and the optional download. Close the window
 to close the app. Keep `Nihongo Lab.exe`, `nihongo-lab.dat` and the folder `translator` together.
 
-**Need a small download?** The green **Code** button, then **Download ZIP**, gives you the same app in about 85 MB **without** the translation model. Its translator then
+**Need a small download?** The green **Code** button, then **Download ZIP**, gives you the same app in about 90 MB **without** the translation model. Its translator then
 uses our written patterns only, and is much weaker.
 
 **The better translator** is kept in `%LOCALAPPDATA%\Nihongo Lab translator`, apart from the app, so that updates do not download it again. Remove it in the
@@ -379,6 +416,8 @@ Level 0  →  N5  →  N4  →  N3  →  N2  →  N1        (in each level: kanj
 - Quizzes are cumulative: each level also revises the levels below it.
 - Hard papers end with a few questions from beyond your level, as a preview.
 
+Model papers are separate: open them from the quiz room of N5, N4 or N3. They have no pass mark; the review shows you what to study next.
+
 ## 🔒 Your privacy
 
 | What | Where it goes |
@@ -414,6 +453,7 @@ These open projects made Nihongo Lab possible, and they keep their own licences:
 | [CAT-Translate-7b-GGUF](https://huggingface.co/mradermacher/CAT-Translate-7b-GGUF) by mradermacher | The smaller 4-bit copy of the 7B model | MIT |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | Runs the models on your computer | MIT |
 | [Tatoeba](https://tatoeba.org/), through [OPUS](https://opus.nlpl.eu/) (J. Tiedemann, 2012) | Sentence pairs for the training | CC BY 2.0 FR |
+| [JLPT official practice workbooks and sample questions](https://www.jlpt.jp/e/samples/sampleindex.html), by the Japan Foundation and JEES | 339 marked questions in the model papers | Rights stay with their owners |
 | [Jotoba](https://jotoba.de/) | Optional online word look-ups | Service of its owners |
 | [Three.js](https://threejs.org/) | Home page 3D effect | MIT |
 | [DM Sans](https://fonts.google.com/specimen/DM+Sans) and [Barlow Condensed](https://fonts.google.com/specimen/Barlow+Condensed) | Fonts | SIL OFL 1.1 |
@@ -424,13 +464,13 @@ Full credits are in the [credits](Nihongo%20Lab/credits) folder and on the pages
 
 These come next. We do not promise dates; each one is released when it is good enough to study with.
 
-- 📄 **Reading model papers.** Complete reading papers in the style of the exam, with original texts, one sitting at a time.
+- 🎧 **Listening and conversation:** short talks and dialogues, from slow and clear to natural speed.
+- 📄 **Model papers for N2 and N1.**
 - 🌐 **A website version**, so that Nihongo Lab also works on phones and tablets, with nothing to download.
 - ✉️ **Email verification and a recovery email**, planned together with the website.
 
 ## 🌱 Future plans
 
-- 🎧 **Listening practice:** conversations and short talks, from slow and clear to natural speed.
 - 🗻 **Beyond JLPT:** kanji, words and grammar that no level asks for, but Japan still uses.
 
 **Done so far**
@@ -440,6 +480,7 @@ These come next. We do not promise dates; each one is released when it is good e
 - [x] Translator, with a language model trained for this app
 - [x] Flashcards, writing practice, search and study maps
 - [x] Slang and more everyday Japanese in Level 0
+- [x] Model papers for N5, N4 and N3
 
 Found a mistake, or have an idea? Use the feedback form on the home page of the app, or [open an issue](https://github.com/KKartik1421/Nihongo-Labs-Git/issues).
 
