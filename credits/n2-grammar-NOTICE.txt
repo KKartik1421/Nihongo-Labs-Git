@@ -1,11 +1,13 @@
 NIHONGO LAB / PHASE 5C / N2 GRAMMAR
 
-216 grammar lessons. The JLPT publishes no grammar list; this is a practical study collection.
+234 grammar lessons. The JLPT publishes no grammar list; this is a practical study collection.
 
 Base list: JLPT Sensei, 197 points. https://jlptsensei.com/jlpt-n2-grammar-list/
 Left out, already taught: にしても～にしても (N3 0082)、より (from) (N4 0123)
 Added (21): たところ、を～として / を～とする、折に、くらいなら、ことになると / こととなると、ずじまい、てこのかた、てみせる、となると / となれば、とは、ぶる、ないとも限らない、はさておき、ようものなら、ようになっている、ばと思います、ったら / ってば、のなんのって、といったら、み、連用中止
 A point was added when at least two N2 lists, or the old official level-2 list, have it and no N5-N3 lesson teaches it.
+Lessons 217-234 were added on 2026-12-30. Real N2 papers from 2010 to 2023 ask these points and no lesson
+taught them. Seven of them are about word formation. They are our own choice: に次いで / に次ぐ、に備えて、に欠かせない、それなりに / それなりの、だからといって、だけなら / でよければ、とばかり思っていた、限りでは、お～です、お見えになる・おいでになる、承ります・～ております、不～・無～・非～・未～、現～・前～・初～・再～、副～・準～・仮～・総～、高～・悪～・真～・異～、～界・～率・～費・～制、～風・～流・～状・～順、～連れ・～沿い・～切れ・～づらい
 
 LISTS COMPARED (read 2026-12-22):
 JLPT Sensei, 197 grammar points. https://jlptsensei.com/jlpt-n2-grammar-list/

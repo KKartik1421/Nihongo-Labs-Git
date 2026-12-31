@@ -1,0 +1,8 @@
+Nihongo Lab word sounds (assets/words)
+
+The voice: VOICEVOX Nemo (https://voicevox.hiroshiba.jp/nemo/). The sounds were made with VOICEVOX CORE and are used under the VOICEVOX Nemo terms.
+
+"Real person": recordings by Tofugu (https://www.tofugu.com/) and WaniKani (https://www.wanikani.com/), from https://github.com/tofugu/japanese-vocabulary-pronunciation-audio, used under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Changes: silence at both ends was cut, the loudness was evened out and the files were saved in the Opus format. These changed recordings are offered under the same licence.
+
+The melody of the words was checked against the accent list of Kanjium (https://github.com/mifunetoshiro/kanjium) by Uros O. and others, CC BY-SA 4.0.

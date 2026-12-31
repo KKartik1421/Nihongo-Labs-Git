@@ -1,11 +1,13 @@
 NIHONGO LAB / PHASE 6C / N1 GRAMMAR
 
-246 grammar lessons. The JLPT publishes no grammar list; this is a practical study collection.
+274 grammar lessons. The JLPT publishes no grammar list; this is a practical study collection.
 
 Base list: JLPT Sensei, 253 points. https://jlptsensei.com/jlpt-n1-grammar-list/
 Left out, already taught: ぶる / ぶって / ぶった (N2 0206)、いずれにしても / いずれにしろ / いずれにせよ (N2 0102)、甲斐もなく（かいもなく） (N2 0044)、くらいなら (N2 0199)、ないとも限らない（ないともかぎらない） (N2 0207)、のなんのって (N2 0213)、折に（おりに） (N2 0198)、てみせる (N2 0203)、というわけだ (N3 0166)、というわけではない (N3 0167)、となると / となれば (N2 0204)、とは (N2 0205)、ってば / ったら (N2 0212)、はさておき (N2 0208)、ずじまい (N2 0201)
 Added (8): ともなると / ともなれば、もそこそこに、ないでもない、ことだし、を頼りに、た分だけ、かというと / かといえば、ひとり～のみならず
 A point was added when at least two lists place it at N1 or lower, or the old official level-1 list has it, and no N5-N2 lesson teaches it.
+Lessons 247-274 were added on 2026-12-31. Real N1 papers from 2010 to 2023 ask these points and no lesson
+taught them. They are our own choice: を受けて、を最後に、～は～で / それはそれで、～も～だ、～が～だけに、としか言いようがない、といっても過言ではない、ともいうべき、どうりで、いっさい～ない、なんら～ない、と引き換えに、なんてもんじゃない、はいいが、ことは否めない、かつ、それが / それを、そうかと思えば、をも、つもりが、てからでは、こととする、～ざる～ (知られざる)、てやってください、ないうちから、としましては / といたしましては、～て～ないことはない、～も～ないも
 
 LISTS COMPARED (read 2026-12-25):
 JLPT Sensei, 253 grammar points. https://jlptsensei.com/jlpt-n1-grammar-list/

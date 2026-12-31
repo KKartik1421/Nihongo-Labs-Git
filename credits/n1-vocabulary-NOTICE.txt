@@ -1,32 +1,31 @@
-NIHONGO LAB / PHASE 5B / N2 VOCABULARY
+NIHONGO LAB / PHASE 6B / N1 VOCABULARY
 
-1,727 vocabulary lessons, each with five or more original example sentences.
+2,925 vocabulary lessons, each with five or more original example sentences.
 The JLPT publishes no vocabulary list. This is a practical study collection, not an official syllabus.
 
-BASE SELECTION: 1,906 rows from Open Anki JLPT, MIT license.
-https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/1ad66734417aca9dbcca6b2d5ee440cb13ab3ba0/src/n2.csv
+BASE SELECTION: 2,699 rows from Open Anki JLPT, MIT license.
+https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/1ad66734417aca9dbcca6b2d5ee440cb13ab3ba0/src/n1.csv
 Revision: 1ad66734417aca9dbcca6b2d5ee440cb13ab3ba0
-SHA-256: 2d0f1ddd6222881cd9fc2ca701db74300af99b3f1f84d5ac3c18411c20f0c055
+SHA-256: 120911636c019899552aa6d7bd64b036ecef4bedfe272a744f75735c46aae5cd
 Original Tanos / Jonathan Waller ancestry: https://www.tanos.co.uk/jlpt/
 Source permission: https://www.tanos.co.uk/jlpt/sharing/
 MIT notice: VOCAB-CORPUS-LICENSE.txt
 
-Left out: 144 rows our N5-N3 lessons already teach and 5 source mistakes.
-Joined: 45 second spellings, shown in the main word's note.
-Added: 15 checked words the base list does not have.
+Left out: 8 rows our N5-N2 lessons already teach and 1 source mistakes.
+Joined: 20 second spellings, shown in the main word's note.
+Added: 255 checked words the base list does not have, 149 of them asked in real N1 papers from 2010 to 2023.
 
-COVERAGE COMPARISONS (read 2026-12-22):
-Nihongo Master: 1,910 advertised entries. https://www.nihongomaster.com/jlpt-n2-vocabulary-list
-Shikken: 1,739 entries, CC BY-SA 4.0. https://shikken.app/en/jlpt-n2-vocabulary-list/
-A Tanos N2 PDF was a further coverage reference; it is not republished.
-Open Anki, Shikken and that PDF share Tanos ancestry, so their agreement is not independent proof.
+COVERAGE COMPARISONS (read 2026-12-25):
+Nihongo Master: 3,087 advertised entries. https://www.nihongomaster.com/jlpt-n1-vocabulary-list
+Shikken: 3,043 entries, CC BY-SA 4.0. https://shikken.app/en/jlpt-n1-vocabulary-list/
+Open Anki and Shikken share Tanos ancestry, so their agreement is not independent proof.
 日本語教育語彙表 (http://jhlee.sakura.ne.jp/JEV/) was used to compare general difficulty.
 It grades difficulty, not JLPT level. Its contents are not republished here.
 JLPT Sensei was not used for vocabulary selection or counts.
 
 LEXICAL DATA:
 JMdict English 3.6.2+20261208010459; spelling and reading restrictions checked.
-15 set phrases and word parts have no matching headword there and were checked by hand.
+6 set phrases and word parts have no matching headword there and were checked by hand.
 © James William Breen and the Electronic Dictionary Research and Development Group.
 https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project
 https://www.edrdg.org/edrdg/licence.html
